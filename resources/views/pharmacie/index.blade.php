@@ -20,13 +20,12 @@
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title">{{ $medicine->nom }}</h5>
                         <p class="card-text">{{ Str::limit($medicine->description, 100) }}</p>
-                        <p><strong>Prix:</strong> {{ $medicine->prix }} دج</p>
+                        <p><strong>Prix:</strong> {{ $medicine->prix }} MRU</p>
 
                         @if(auth()->user()->role === 'pharmacy')
                             <a href="{{ route('pharmacie.create', $medicine) }}"
                                class="btn btn-primary mt-auto">
-                                طلب الدواء
-                            </a>
+                           Commandez </a>
                         @endif
                     </div>
                 </div>

@@ -10,14 +10,14 @@
         <table class="table table-bordered table-striped">
             <thead>
                 <tr>
-                    <th>اسم الدواء</th>
-                    <th>الكمية</th>
-                    <th>السعر الإجمالي</th>
-                    <th>الممون</th>
-                    <th>طريقة الدفع</th>
-                    <th>إثبات الدفع</th>
-                    <th>الحالة</th>
-                    <th>تاريخ الطلب</th>
+                    <th> Nom de Medicament</th>
+                    <th>quantite</th>
+                    <th> Prix total</th>
+                    <th>Fournisseur</th>
+                    <th> Mode de paiement</th>
+                    <th> confirme de paiement</th>
+                    <th>Etat</th>
+                    <th> Date de commande</th>
                 </tr>
             </thead>
             <tbody>
@@ -43,9 +43,9 @@
                         </td>
                         <td>
                             @switch($order->status)
-                                @case('pending') <span class="badge bg-warning">قيد الانتظار</span> @break
-                                @case('accepted') <span class="badge bg-success">تم القبول</span> @break
-                                @case('rejected') <span class="badge bg-danger">مرفوض</span> @break
+                                @case('pending') <span class="badge bg-warning">En attend </span> @break
+                                @case('accepted') <span class="badge bg-success">accepter</span> @break
+                                @case('rejected') <span class="badge bg-danger">Rejeter</span> @break
                                 @default <span class="badge bg-secondary">{{ $order->status }}</span>
                             @endswitch
                         </td>

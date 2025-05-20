@@ -13,20 +13,56 @@ use App\Http\Controllers\Auth\RegisteredUserController;
 |--------------------------------------------------------------------------
 */
 
-Route::middleware(['auth'])->prefix('suppliers')->name('suppliers.')->group(function () {
-    Route::get('orders', [OrderController::class, 'indexForSupplier'])->name('orders.index');
-    Route::patch('orders/{order}/status', [OrderController::class, 'updateStatus'])->name('orders.updateStatus');
+// ✅ الصفحة الرئيسية (غير محمية)
+Route::get('/', function () {
+    return view('welcome');
 });
 
-// ✅ عرض الطلبات للمورد
+// ✅ تسجيل مستخدم جديد
+Route::get('register', [RegisteredUserController::class, 'create'])->name('register');
+Route::post('register', [RegisteredUserController::class, 'store']);
+
+// ✅ مسارات تتطلب تسجيل دخول فقط
 Route::middleware(['auth'])->group(function () {
-    Route::get('/suppliers/orders', [OrderController::class, 'indexForSupplier'])->name('suppliers.orders.index');
+
+    // ✅ إدارة الملف الشخصي
+    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
+    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
+    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+
+    // ✅ إعادة توجيه حسب الدور
+    Route::get('/redirect-role', function () {
+        $user = auth()->user();
+        if ($user->role === 'supplier') {
+            return redirect()->route('suppliers.index');
+        } elseif ($user->role === 'pharmacy') {
+            return redirect()->route('pharmacies.index');
+        } else {
+            abort(403, 'Unauthorized');
+        }
+    })->name('redirect.role');
+});
+
+// ✅ مسارات الموردين (محمية)
+Route::middleware(['auth', 'role:supplier'])->prefix('suppliers')->name('suppliers.')->group(function () {
+    Route::get('/', [SupplierController::class, 'index'])->name('index');
+    Route::get('/create', [SupplierController::class, 'create'])->name('create');
+    Route::post('/', [SupplierController::class, 'store'])->name('store');
+    Route::get('/{supplier}/edit', [SupplierController::class, 'edit'])->name('edit');
+    Route::put('/{supplier}', [SupplierController::class, 'update'])->name('update');
+    Route::delete('/{supplier}', [SupplierController::class, 'destroy'])->name('destroy');
+
+    // ✅ إدارة الطلبات للمورد
+    Route::get('/orders', [OrderController::class, 'indexForSupplier'])->name('orders.index');
     Route::patch('/orders/{order}/status', [OrderController::class, 'updateStatus'])->name('orders.updateStatus');
 });
 
-// ✅ الصفحة الرئيسية
-Route::get('/', function () {
-    return view('welcome');
+// ✅ مسارات الصيدليات (محمية)
+Route::middleware(['auth', 'role:pharmacy'])->prefix('pharmacies')->name('pharmacie.')->group(function () {
+    Route::get('/', [PharmacyController::class, 'index'])->name('index');
+    Route::get('/{medicine}/create', [PharmacyController::class, 'create'])->name('create');
+    Route::post('/', [PharmacyController::class, 'store'])->name('store');
+    Route::get('/my-orders', [PharmacyController::class, 'myOrders'])->name('orders');
 });
 
 // ✅ لوحة التحكم (بعد التحقق من البريد)
@@ -34,44 +70,5 @@ Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 
-// ✅ تسجيل مستخدم جديد
-Route::get('register', [RegisteredUserController::class, 'create'])->name('register');
-Route::post('register', [RegisteredUserController::class, 'store']);
-
-// ✅ إدارة الملف الشخصي
-Route::middleware(['auth'])->group(function () {
-    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
-    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
-    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-});
-
-// ✅ إعادة توجيه حسب الدور (supplier/pharmacy)
-Route::get('/redirect-role', function () {
-    $user = auth()->user();
-    return $user->role === 'supplier'
-        ? redirect()->route('suppliers.index')
-        : redirect()->route('pharmacie.index');
-})->middleware(['auth'])->name('redirect.role');
-
-// ✅ الموردين (Suppliers)
-Route::middleware(['auth'])->group(function () {
-    Route::resource('suppliers', SupplierController::class);
-});
-Route::resource('suppliers', SupplierController::class);
-
-
-// عرض قائمة الأدوية
-Route::get('/pharmacie', [PharmacyController::class, 'index'])->name('pharmacie.index');
-
-// عرض نموذج إضافة طلب لدواء معين
-Route::get('/pharmacie/{medicine}/create', [PharmacyController::class, 'create'])->name('pharmacie.create');
-
-// تخزين الطلب
-Route::post('/pharmacie', [PharmacyController::class, 'store'])->name('pharmacie.store');
-
-// عرض قائمة طلبات الصيدلية
-Route::get('/pharmacie/mes-commandes', [PharmacyController::class, 'myOrders'])->name('pharmacie.orders');
-
-
-// ✅ ملفات auth التلقائية
+// ✅ ملفات المصادقة (auth)
 require __DIR__.'/auth.php';

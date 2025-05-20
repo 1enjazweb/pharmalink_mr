@@ -15,7 +15,7 @@
             <h3>{{ $supplies->nom }}</h3>
 
             <!-- Supplier Price -->
-            <p><span>Prix:</span> {{ $supplies->prix }} €</p>
+            <p><span>Prix:</span> {{ $supplies->prix }} MRU</p>
 
             <!-- Supplier Description -->
             <p><span>Description:</span> {{ $supplies->description }}</p>

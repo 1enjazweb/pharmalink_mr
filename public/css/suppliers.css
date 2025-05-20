@@ -299,3 +299,141 @@ body {
     max-width: 100px;
     border-radius: 5px;
 }
+
+
+
+
+
+/* ====== Table Styling ====== */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #28a745;
+    color: white;
+}
+
+.table thead th {
+    padding: 12px 15px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.table tbody tr {
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+    border-radius: 8px;
+}
+
+.table tbody tr:hover {
+    background-color: #e6f4ea;
+}
+
+.table tbody td {
+    padding: 12px 15px;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 14px;
+    color: #343a40;
+}
+
+/* الصور داخل الخلايا */
+.table tbody td img {
+    max-width: 80px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.table tbody td img:hover {
+    transform: scale(1.05);
+}
+
+/* Badge statuses */
+.badge {
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 13px;
+    color: #fff;
+    display: inline-block;
+    min-width: 70px;
+}
+
+.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}
+
+.bg-success {
+    background-color: #28a745 !important;
+}
+
+.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+/* Form select in table */
+.form-select {
+    width: 100%;
+    padding: 6px 10px;
+    font-size: 13px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.form-select:focus {
+    border-color: #28a745;
+    background-color: #fff;
+    outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .table thead {
+        display: none;
+    }
+    .table, 
+    .table tbody, 
+    .table tr, 
+    .table td {
+        display: block;
+        width: 100%;
+    }
+    .table tr {
+        margin-bottom: 15px;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border-radius: 12px;
+        padding: 15px;
+    }
+    .table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+    .table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 12px;
+        font-weight: 700;
+        color: #343a40;
+        white-space: nowrap;
+        text-align: left;
+    }
+    .form-select {
+        width: auto;
+        margin: 10px 0 0 0;
+    }
+}
