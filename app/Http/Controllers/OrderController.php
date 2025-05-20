@@ -1,6 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
+use App\Models\Order;               // ← استيراد موديل Order
 
 use Illuminate\Http\Request;
 
@@ -61,4 +62,38 @@ class OrderController extends Controller
     {
         //
     }
+
+
+
+    public function indexForSupplier()
+    {
+        // يجلب الطلبات المرتبطة بالمورد الحالي مع بيانات الصيدلية والدواء
+        $orders = Order::with(['pharmacy', 'medicine'])
+                       ->where('supplier_id', auth()->id())
+                       ->latest()
+                       ->get();
+    
+        return view('suppliers.orders_index', compact('orders'));
+    }
+    
+    public function updateStatus(Request $request, Order $order)
+    {
+        // يتأكد أن هذا المورد هو صاحب الطلب
+        $this->authorize('update', $order);
+    
+        $request->validate([
+            'status' => 'required|in:accepted,rejected',
+        ]);
+    
+        $order->update(['status' => $request->status]);
+    
+        return back()->with('success', 'تم تحديث حالة الطلب بنجاح.');
+    }
+    
+
+
+
+
+
+
 }

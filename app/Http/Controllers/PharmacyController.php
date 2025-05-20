@@ -2,70 +2,93 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Medicaments;
+use App\Models\Order;
 use Illuminate\Http\Request;
-use App\Models\medicaments;
+use Illuminate\Support\Facades\Auth;
 
 class PharmacyController extends Controller
 {
     /**
-     * Display a listing of the resource.
+     * Affiche la liste de tous les médicaments.
      */
     public function index()
     {
-        //
-        
-
-$pharmacie = medicaments::all(); // فقط الأدوية الخاصة بالمورد
-return view('pharmacie.index', compact('pharmacie'));
-
-
+        $medicines = Medicaments::all();
+        return view('pharmacie.index', compact('medicines'));
     }
 
     /**
-     * Show the form for creating a new resource.
+     * Affiche le formulaire de commande pour un médicament.
      */
-    public function create()
-    {
-        //
-    }
+   public function create(Medicaments $medicine)
+{
+    $medicine->load('user');
+    return view('pharmacie.create', compact('medicine'));
+}
 
     /**
-     * Store a newly created resource in storage.
+     * Enregistre la nouvelle commande.
      */
     public function store(Request $request)
     {
-        //
+        $data = $request->validate([
+        'quantite'        => 'required|integer|min:1',
+        'medicine_id'     => 'required|exists:medicaments,id',
+        'supplier_id'     => 'required|exists:users,id',
+        'payment_method'  => 'required|string|max:255',
+        'payment_proof'   => 'required|file|mimes:jpg,jpeg,png,pdf|max:2048',
+    ]);
+
+    // Stocker le fichier de preuve de paiement
+    $paymentProofPath = $request->file('payment_proof')->store('images', 'public');
+
+    // Récupérer le médicament et calculer le prix total
+    $medicine = Medicaments::findOrFail($data['medicine_id']);
+    $totalPrice = $medicine->prix * $data['quantite'];
+
+    // Créer la commande
+    Order::create([
+        'medicine_id'    => $data['medicine_id'],
+        'supplier_id'    => $data['supplier_id'],
+        'pharmacy_id'    => Auth::id(),
+        'quantite'       => $data['quantite'],
+        'payment_method' => $data['payment_method'],
+        'payment_proof'  => $paymentProofPath,
+        'total_price'    => $totalPrice,
+        'status'         => 'pending',
+    ]);
+
+    return redirect()
+        ->route('pharmacie.index')
+        ->with('success', 'Commande envoyée avec succès !');}
+
+
+
+
+
+public function myOrders()
+{
+    // Vérifie que l'utilisateur connecté est bien une pharmacie (optionnel)
+    if (Auth::user()->role !== 'pharmacy') {
+        abort(403, 'Accès non autorisé.');
     }
 
-    /**
-     * Display the specified resource.
-     */
-    public function show(string $id)
-    {
-        //
-    }
+    // Récupère les commandes de la pharmacie connectée
+    $orders = Order::with(['medicine', 'supplier'])
+        ->where('pharmacy_id', Auth::id())
+        ->latest()
+        ->get();
 
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(string $id)
-    {
-        //
-    }
+    return view('pharmacie.orders', compact('orders'));
+}
 
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, string $id)
-    {
-        //
-    }
 
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(string $id)
-    {
-        //
-    }
+
+
+
+
+
+
+
 }

@@ -1,6 +1,8 @@
 @extends('layouts.app')
 
 @section('content')
+<div class="container">
+
 <div class="form-wrapper">
     <h2 class="form-title">Ajouter un Médicament</h2>
     <div class="form-container">
@@ -20,6 +22,7 @@
     </div>
 </div>
 @endsection
+
 
 @section('styles')
 <link rel="stylesheet" href="{{ asset('css/suppliers.css') }}">

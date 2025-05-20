@@ -20,6 +20,9 @@ class User extends Authenticatable
         'phone',
         'is_active',
         'profile_image',
+        'banquely_account',
+        'masrafi_account',
+        'sedade_account',
     ];
 
     protected $hidden = [

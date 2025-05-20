@@ -1,7 +1,9 @@
-/* ====== Body Styling ====== */
+/* ====== Global Page Styling ====== */
 body {
-    background-color: #f0f2f5;
+    background-color: #f8f9fa;
     font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
 /* ====== Container Setup ====== */
@@ -11,165 +13,289 @@ body {
     padding: 20px;
 }
 
-/* ====== Page Title Styling ====== */
-.page-title {
+/* ====== Page Titles ====== */
+.page-title,
+.container > h1 {
     text-align: center;
     font-size: 32px;
-    color: #222;
+    color: #343a40;
     margin-bottom: 25px;
 }
 
-/* ====== Add Button Section ====== */
-.btn-add {
-    display: inline-block;
-    background-color: #28a745;
-    color: white;
-    font-weight: bold;
-    padding: 12px 22px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-size: 16px;
-    transition: background-color 0.3s ease;
-    margin-bottom: 25px;
-    text-align: center;
-}
 
-.btn-add:hover {
-    background-color: #218838;
-}
-
-/* ====== Supplier List Grid ====== */
-.supplier-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 20px;
-}
-
-/* ====== Supplier Card Styling ====== */
-.supplier-card {
-    background: linear-gradient(135deg, #ffffff, #f9f9f9);
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+/* ====== Card (Compact Order Style) ====== */
+.card {
+    max-width: 400px;
+    margin: 15px auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     padding: 15px;
-    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
 }
 
-.supplier-card:hover {
-    transform: translateY(-5px);
+.card:hover {
+    transform: translateY(-3px);
 }
 
-.supplier-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 10px;
+.card-body {
+    text-align: left;
 }
 
-/* ====== Supplier Name and Description ====== */
-.supplier-card h3 {
-    color: #007185;
-    font-size: 20px;
-    margin-bottom: 8px;
-}
-
-.supplier-card p {
+.card p {
+    font-size: 14px;
     color: #444;
-    margin: 4px 0;
+    margin: 6px 0;
 }
 
-.supplier-card p span {
-    font-weight: bold;
-    color: #222;
+.card p strong {
+    color: #000;
+    font-weight: 600;
 }
 
-/* ====== Actions Section for Edit & Delete Buttons ====== */
+/* ====== Actions (Buttons inside Card) ====== */
 .actions {
     display: flex;
     justify-content: space-between;
-    margin-top: 12px;
+    margin-top: 10px;
 }
 
+.actions .btn {
+    flex: 1;
+    font-size: 14px;
+    padding: 8px 12px;
+    margin: 0 5px;
+}
+
+/* ====== Status Badges ====== */
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.bg-warning { background-color: #ffc107; }
+.bg-success { background-color: #28a745; }
+.bg-danger  { background-color: #dc3545; }
+
+/* ====== Status Update Select ====== */
+.form-select {
+    width: auto;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    margin: 10px auto 0;
+    display: block;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-select:focus {
+    border-color: #28a745;
+    background-color: #fff;
+    outline: none;
+}
+
+/* ====== Form Wrapper (Order Form) ====== */
+.form-wrapper {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    animation: fadeInUp 0.5s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== Form Elements ====== */
+.form-wrapper form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-wrapper label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #343a40;
+}
+
+.form-control,
+.form-wrapper .form-select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 14px;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #28a745;
+    background-color: #fff;
+    outline: none;
+}
+
+/* ====== Buttons ====== */
+.btn-primary,
+.btn-secondary,
+.btn-add,
+.btn-edit,
+.btn-delete {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Primary (Send Order) */
+.btn-primary,
+.btn-add,
 .btn-edit {
     background-color: #28a745;
-    color: white;
-    padding: 8px 14px;
-    border: none;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
+    color: #fff;
 }
 
+.btn-primary:hover,
+.btn-add:hover,
 .btn-edit:hover {
     background-color: #218838;
 }
 
+/* Secondary (Cancel) */
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Delete Button (Reject) */
 .btn-delete {
     background-color: #dc3545;
-    color: white;
-    padding: 8px 14px;
-    border: none;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
-    cursor: pointer;
+    color: #fff;
 }
 
 .btn-delete:hover {
     background-color: #c82333;
 }
 
-/* ====== Form Styling ====== */
-.form-wrapper {
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 30px;
-    background-color: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+/* ====== Action Buttons Layout in Cards ====== */
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
 }
 
-.form-title {
-    font-size: 24px;
-    font-weight: bold;
-    margin-bottom: 25px;
-    text-align: center;
-    color: #333;
+/* ====== Responsive Adjustments ====== */
+@media (max-width: 576px) {
+    .container,
+    .card,
+    .form-wrapper {
+        padding: 15px;
+        margin: 20px 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-add,
+    .btn-edit,
+    .btn-delete {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}
+.supplier-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
 }
 
-/* ====== Input Fields Styling ====== */
-.form-control {
-    width: 100%;
-    padding: 12px 15px;
-    margin-bottom: 15px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 14px;
-    background-color: #f9f9f9;
-    transition: border 0.3s ease;
+.supplier-card {
+  flex: 0 0 calc(33.333% - 20px); /* 3 بطاقات في الصف */
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
 }
 
-.form-control:focus {
-    border-color: #28a745;
-    outline: none;
-    background-color: #fff;
+.supplier-card:hover {
+  transform: translateY(-5px);
 }
 
-/* ====== Submit Button Styling ====== */
-.btn-add {
-    width: 100%;
-    background-color: #28a745;
-    color: white;
-    padding: 12px;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+.supplier-card img {
+  width: 60%;
+  border-radius: 8px;
+  margin-bottom: 10px;
 }
 
-.btn-add:hover {
-    background-color: #218838;
+/* للعرض على شاشات متوسطة */
+@media (max-width: 992px) {
+  .supplier-card {
+    flex: 0 0 calc(50% - 20px); /* عمودين */
+  }
+}
+
+/* للعرض على الهواتف */
+@media (max-width: 576px) {
+  .supplier-card {
+    flex: 0 0 100%; /* عمود واحد */
+  }
+}
+
+
+
+
+
+.orders-container {
+    display: flex;
+    overflow-x: auto;  /* Permet le défilement horizontal */
+    gap: 1rem;  /* Espacement entre les cartes */
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+.card {
+    flex-shrink: 0; /* Empêche la carte de se rétrécir */
+    width: 300px; /* Taille des cartes */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Pour améliorer l'apparence des images */
+.card img {
+    max-width: 100px;
+    border-radius: 5px;
 }

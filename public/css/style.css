@@ -160,3 +160,60 @@
 .register-container a:hover {
     text-decoration: underline;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+.order-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #007bff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.order-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.order-card h5 {
+    font-weight: bold;
+    color: #333;
+}
+
+.order-card p {
+    margin: 5px 0;
+    font-size: 15px;
+    color: #444;
+}
+
+.order-card .badge {
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+
+.order-card .form-select {
+    width: auto;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.alert-success {
+    font-size: 14px;
+    text-align: center;
+    border-radius: 6px;
+}

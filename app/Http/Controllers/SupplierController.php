@@ -1,6 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
+use App\Models\Orders;
 
 use App\Models\medicaments;
 use Illuminate\Http\Request;
@@ -58,8 +59,8 @@ $user = auth()->user();
      */
     public function edit(string $id)
     {
-        $supplier = medicaments::findOrFail($id);
-        return view('suppliers.edit', compact('supplier'));
+        $medicament = medicaments::findOrFail($id);
+        return view('suppliers.edit', compact('medicament'));
     }
 
     /**

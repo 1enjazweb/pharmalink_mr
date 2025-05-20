@@ -1,0 +1,366 @@
+/* ====== Container ====== */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* ====== Page Title ====== */
+h1 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 30px;
+}
+
+/* ====== Card Styling ====== */
+.card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+/* ====== Badge Promo ====== */
+.badge-promo {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    font-size: 12px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* ====== Card Image ====== */
+.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    max-height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* ====== Card Body ====== */
+.card-body {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ====== Titles and Text ====== */
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    flex-grow: 1;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* ====== Price ====== */
+.card-body p strong {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* ====== Order Button ====== */
+.btn-primary {
+    background-color: #28a745;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    margin-top: auto;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+/* ====== Grid Responsiveness ====== */
+.col-md-4 {
+    padding-left: 10px;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+@media (min-width: 992px) {
+    .col-md-4 {
+        flex: 0 0 33.3333%;
+        max-width: 33.3333%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .col-md-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+/* ====== Container for cards ====== */
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Permet le retour à la ligne si l'espace est insuffisant */
+    justify-content: center;
+    gap: 20px; /* Espacement entre les cartes */
+}
+
+/* ====== Individual card ====== */
+.medicine-card {
+    flex: 0 0 calc(33.333% - 20px); /* 3 cartes par ligne avec marge */
+    max-width: calc(33.333% - 20px);
+    box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .medicine-card {
+        flex: 0 0 calc(50% - 20px); /* 2 par ligne sur tablette */
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .medicine-card {
+        flex: 0 0 100%; /* 1 par ligne sur mobile */
+        max-width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ====== Table Container ====== */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ====== Page Title ====== */
+h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #28a745;
+    margin-bottom: 30px;
+}
+
+/* ====== Table Styling ====== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.table thead {
+    background-color: #16a34a;
+    color: white;
+}
+
+.table th, .table td {
+    padding: 12px 15px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* ====== Payment Proof Image ====== */
+.table img {
+    max-width: 80px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ====== Status Badges ====== */
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.bg-warning {
+    background-color: #f59e0b;
+}
+
+.bg-success {
+    background-color: #10b981;
+}
+
+.bg-danger {
+    background-color: #ef4444;
+}
+
+.bg-secondary {
+    background-color: #6c757d;
+}
+
+/* ====== Responsive Table on Small Screens ====== */
+@media (max-width: 768px) {
+    .table thead {
+        display: none;
+    }
+
+    .table, .table tbody, .table tr, .table td {
+        display: block;
+        width: 100%;
+    }
+
+    .table tr {
+        margin-bottom: 15px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 12px;
+        font-weight: bold;
+        text-align: left;
+    }
+}
+
+
+/* ====== Container principale du formulaire ====== */
+.order-form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    direction: rtl; /* Pour l'alignement à droite arabe */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ====== Titre du formulaire ====== */
+.order-form-container h2 {
+    text-align: center;
+    color: #16a34a;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* ====== Libellés ====== */
+.order-form-container label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* ====== Champs de formulaire ====== */
+.order-form-container input[type="number"],
+.order-form-container input[type="text"],
+.order-form-container input[type="file"],
+.order-form-container select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-form-container input:focus,
+.order-form-container select:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 5px rgba(22, 163, 74, 0.3);
+    outline: none;
+}
+
+/* ====== Bouton d'envoi ====== */
+.order-form-container button[type="submit"] {
+    background-color: #16a34a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.order-form-container button[type="submit"]:hover {
+    background-color: #15803d;
+    transform: scale(1.02);
+}
+
+/* ====== Responsive mobile ====== */
+@media (max-width: 600px) {
+    .order-form-container {
+        padding: 20px;
+    }
+}
+

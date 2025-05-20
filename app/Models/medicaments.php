@@ -20,9 +20,14 @@ class medicaments extends Model
         'manufacture',
         'expiration_date',
     ];
-    public function supplier()
+  public function supplier()
 {
     return $this->belongsTo(User::class, 'supplier_id');
+}
+
+public function user()
+{
+    return $this->belongsTo(\App\Models\User::class, 'supplier_id');
 }
 
     

@@ -3,9 +3,9 @@
 @section('content')
 <div class="container">
     <h1 class="page-title">Liste des Médicaments</h1>
+<!-- Voir les commandes reçues -->
 
     <!-- Add new supplier button -->
-    <a href="{{ route('suppliers.create') }}" class="btn btn-add">Ajouter un Médicament</a>
 
     <!-- Supplier List Grid -->
     <div class="supplier-list">

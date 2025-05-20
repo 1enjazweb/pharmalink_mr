@@ -17,47 +17,46 @@ class RegisteredUserController extends Controller
     /**
      * Display the registration view.
      */
-    public function create(): View
+    public function create()
     {
         return view('auth.register');
+    
     }
-
     /**
-     * Handle an incoming registration request.
+     * التعامل مع طلب التسجيل
      *
      * @throws \Illuminate\Validation\ValidationException
      */
     public function store(Request $request)
     {
-        // Validation des données de l'utilisateur
+        // التحقق من صحة البياناتr
         $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'email', 'max:255', 'unique:users'],
             'password' => ['required', 'confirmed', Rules\Password::defaults()],
             'role' => ['required', 'in:supplier,pharmacy'],
+            'banquely_account' => ['nullable', 'string', 'max:255'],
+            'masrafi_account' => ['nullable', 'string', 'max:255'],
+            'sedade_account' => ['nullable', 'string', 'max:255'],
         ]);
-    
+// إنشاء المستخدم مع حفظ الحقول الإضافية فقط إذا كان المورد (supplier)
         $user = User::create([
-            'name' => $request->name,
+            'name' =>$request->name,
             'email' => $request->email,
             'password' => Hash::make($request->password),
             'role' => $request->role,
+            'banquely_account' =>$request->role === 'supplier' ? $request->banquely_account : null,
+            'masrafi_account' =>$request->role === 'supplier' ?$request->masrafi_account : null,
+            'sedade_account' =>$request->role === 'supplier' ? $request->sedade_account : null,
         ]);
 
-        // Déclenchement de l'événement "Registered" pour toute logique supplémentaire
+        // حدث المستخدم مباشرة بعد التسجيل
         event(new Registered($user));
 
-        // Connexion automatique de l'utilisateur après l'inscription
+        // تسجيل دخول المستخدم مباشرة بعد التسجيل
         Auth::login($user);
-        return redirect()->route('redirect.role'); // سيتم إنشاؤه الآن
 
-        // Rediriger l'utilisateur en fonction de son rôle
-       // if ($user->role == 'supplier') {
-            // Rediriger vers la page des fournisseurs
-           // return redirect()->route('suppliers.index');
-      //  }
-
-        // Sinon, rediriger vers la page des pharmacies
-        //return redirect()->route('pharmacy.index');
+        // توجيه المستخدم إلى صفحة مناسبة بناءً على الدور
+        return redirect()->route('redirect.role');
     }
 }

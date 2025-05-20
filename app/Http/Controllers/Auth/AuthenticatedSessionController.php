@@ -9,7 +9,7 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\View\View;
-use App\Http\Controllers\SupplierController;
+use App\Http\Controllers\SipplierController;
 class AuthenticatedSessionController extends Controller
 {
     /**
@@ -34,7 +34,7 @@ class AuthenticatedSessionController extends Controller
             $request->session()->regenerate();
     
             // ✅ وجه المستخدم إلى صفحة الأدوية
-            return redirect()->route('suppliers.index');
+            return redirect()->route('redirect.role');
         }
     
         return back()->withErrors([

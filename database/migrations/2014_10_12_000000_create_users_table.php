@@ -22,6 +22,14 @@ return new class extends Migration
             $table->string('phone')->nullable();
             $table->boolean('is_active')->default(true);
             $table->string('profile_image')->nullable();
+ 
+
+ $table->string('banquely_account')->nullable();
+           $table->string('masrafi_account')->nullable();
+           $table->string('sedade_account')->nullable();
+
+
+
 
             $table->rememberToken();
             $table->timestamps();
