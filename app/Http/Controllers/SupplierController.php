@@ -31,28 +31,38 @@ $user = auth()->user();
      * تخزين دواء جديد في قاعدة البيانات.
      */
     public function store(Request $request)
-    {
-        $validated = $request->validate([
-            'nom' => 'required|string',
-            'description' => 'required|string',
-            'prix' => 'required|numeric',
-            'photo' => 'nullable|image|mimes:jpeg,png,jpg|max:2048',
-            'quantite' => 'required|numeric',
-            'categorie' => 'required|string',
-            'manufacture' => 'required|string',
-            'expiration_date' => 'required|date',
-        ]);
+{
+    $user = auth()->user();
 
-        if ($request->hasFile('photo')) {
-            $validated['photo'] = $request->file('photo')->store('image', 'public');
-        }
+    // تحقق من الاشتراك
+    $subscription = $user->subscription;
 
-        $validated['supplier_id'] = auth()->id(); // ربط الدواء بالمورد الحالي
-
-        medicaments::create($validated);
-
-        return redirect()->route('suppliers.index')->with('success', 'تمت إضافة الدواء بنجاح');
+    if (!$subscription || !$subscription->is_active || $subscription->end_date->lt(now())) {
+        return redirect()->route('subscription.form')->with('error', 'عليك تجديد الاشتراك الخاص بك قبل إضافة أدوية جديدة.');
     }
+
+    $validated = $request->validate([
+        'nom' => 'required|string',
+        'description' => 'required|string',
+        'prix' => 'required|numeric',
+        'photo' => 'nullable|image|mimes:jpeg,png,jpg|max:2048',
+        'quantite' => 'required|numeric',
+        'categorie' => 'required|string',
+        'manufacture' => 'required|string',
+        'expiration_date' => 'required|date',
+    ]);
+
+    if ($request->hasFile('photo')) {
+        $validated['photo'] = $request->file('photo')->store('image', 'public');
+    }
+
+    $validated['supplier_id'] = $user->id; // ربط الدواء بالمورد الحالي
+
+    medicaments::create($validated);
+
+    return redirect()->route('suppliers.index')->with('success', 'تمت إضافة الدواء بنجاح');
+}
+
 
     /**
      * عرض نموذج تعديل دواء.

@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\Medicaments;
 use App\Models\Order;
+use App\Models\subscription;
+
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -32,6 +34,17 @@ class PharmacyController extends Controller
      */
     public function store(Request $request)
     {
+
+        $user = auth()->user(); // ✅ تصحيح الكتابة
+
+        // ✅ التحقق من صلاحية الاشتراك
+        if (
+            !$user->subscription || 
+            !$user->subscription->is_active || 
+            now()->gt($user->subscription->end_date)
+        ) {
+            return redirect()->route('subscription.form')->with('error', 'انتهى اشتراكك أو غير مفعل، يرجى التجديد.');
+        }
         $data = $request->validate([
         'quantite'        => 'required|integer|min:1',
         'medicine_id'     => 'required|exists:medicaments,id',

@@ -1,219 +1,163 @@
+/* Reset and base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Header / Navbar */
+header {
+    height: 70px; /* ارتفاع ثابت للهيدر */
+    background-color: #16a34a; /* مثال */
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #a7f3d0; /* لون أخضر فاتح */
+}
+
+/* Main content wrapper (مساحة الفورم تحت الهيدر) */
+.main-content {
+    height: calc(100vh - 70px); /* النافذة كلها ناقص ارتفاع الهيدر */
+    margin-top: 70px; /* مسافة تحت الهيدر */
+    display: flex;
+    justify-content: center; /* تمركز أفقياً */
+    align-items: center; /* تمركز عمودياً */
+}
+
+/* Login form container */
 .login-container {
+    background-color: #ffffff;
     max-width: 400px;
-    margin: 50px auto;
-    padding: 30px;
-    background: #f9f9f9;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    font-family: Arial, sans-serif;
+    width: 90%; /* مرن على الشاشات الصغيرة */
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 128, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
 }
 
+/* Form heading */
 .login-container h2 {
-    text-align: center;
     margin-bottom: 25px;
-    color: #333;
+    color: #16a34a;
+    font-size: 26px;
+    font-weight: 700;
 }
 
-.login-container label {
-    display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
-    color: #555;
-}
-
-.login-container input[type="email"],
-.login-container input[type="password"] {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    margin-bottom: 10px;
-    font-size: 14px;
-}
-
-.login-container input[type="checkbox"] {
-    margin-right: 5px;
-}
-
-.login-container .error {
-    color: red;
-    font-size: 13px;
-}
-
-.login-container .status {
-    color: green;
-    margin-bottom: 10px;
-    text-align: center;
-}
-
-.login-container .actions {
+/* Input group */
+.input-group {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    margin-top: 20px;
-}
-
-.login-container button {
-    background-color: #007bff;
-    color: white;
-    padding: 10px 18px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 14px;
-}
-
-.login-container button:hover {
-    background-color: #0056b3;
-}
-
-.login-container a {
-    color: #007bff;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.login-container a:hover {
-    text-decoration: underline;
-}
-
-
-
-.register-container {
-    max-width: 400px;
-    margin: 50px auto;
-    padding: 30px;
-    background: #f9f9f9;
-    border: 1px solid #ddd;
+    background-color: #f1f1f1;
     border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    padding: 10px 15px;
 }
 
-.register-container h2 {
-    text-align: center;
-    margin-bottom: 25px;
+.input-group .icon {
+    color: #16a34a;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.input-group input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
     color: #333;
 }
 
-.register-container label {
-    display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
-    color: #555;
-}
-
-.register-container input[type="email"],
-.register-container input[type="password"],
-.register-container input[type="text"] {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    margin-bottom: 10px;
+/* Error message */
+.error {
+    color: #e11d48;
     font-size: 14px;
+    text-align: left;
+    margin-top: -10px;
+    margin-bottom: 15px;
 }
 
-.register-container input[type="checkbox"] {
-    margin-right: 5px;
+/* Status message */
+.status {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
 }
 
-.register-container .error {
-    color: red;
-    font-size: 13px;
-}
-
-.register-container .status {
-    color: green;
-    margin-bottom: 10px;
-    text-align: center;
-}
-
-.register-container .actions {
+/* Form actions (checkbox, links, button) */
+.actions {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 20px;
+    flex-wrap: wrap;
 }
 
-.register-container button {
-    background-color: #28a745;
+/* Submit button */
+.actions button {
+    background-color: #16a34a;
     color: white;
-    padding: 10px 18px;
     border: none;
-    border-radius: 4px;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 16px;
     cursor: pointer;
-    font-size: 14px;
+    transition: background-color 0.3s ease;
 }
 
-.register-container button:hover {
-    background-color: #218838;
+.actions button:hover {
+    background-color: #15803d;
 }
 
-.register-container a {
-    color: #007bff;
+/* Links */
+.actions a {
+    color: #2563eb;
     text-decoration: none;
     font-size: 14px;
-}
-
-.register-container a:hover {
-    text-decoration: underline;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-.order-card {
-    background: #fff;
-    border: 1px solid #e2e8f0;
-    border-left: 5px solid #007bff;
-    border-radius: 10px;
-    padding: 20px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    transition: 0.3s;
-}
-
-.order-card:hover {
-    transform: scale(1.01);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-}
-
-.order-card h5 {
-    font-weight: bold;
-    color: #333;
-}
-
-.order-card p {
-    margin: 5px 0;
-    font-size: 15px;
-    color: #444;
-}
-
-.order-card .badge {
-    font-size: 14px;
-    padding: 5px 10px;
-    border-radius: 50px;
-}
-
-.order-card .form-select {
-    width: auto;
-    display: inline-block;
     margin-top: 10px;
 }
 
-.alert-success {
-    font-size: 14px;
-    text-align: center;
-    border-radius: 6px;
+.actions a:hover {
+    text-decoration: underline;
 }
+
+/* Animation for fadeIn */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+  
+
+
+
+

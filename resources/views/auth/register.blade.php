@@ -1,111 +1,112 @@
-php
 @extends('layouts.app')
 
 @section('content')
-    <div class="register-container">
-        <h2>Register</h2>
+<div class="main-content">
+    <div class="login-container">
+         <img src="{{ asset('images/logo-login.png') }}" alt="PharmaLink Logo" style="max-width: 150px; margin-bottom: 20px;">
+        <h2>Pharmalik</h2>
 
-        <!-- تسجيل مستخدم جديد -->
+
         <form method="POST" action="{{ route('register') }}">
             @csrf
 
             <!-- Name -->
-            <div>
-                <label for="name">Name</label>
-                <input id="name" type="text" name="name" value="{{ old('name') }}" required autofocus>
-                @error('name')
-                    <div class="error">{{ $message }}</div>
-                @enderror
+            <div class="input-group">
+                <input id="name" type="text" name="name" value="{{ old('name') }}" placeholder="Name" required autofocus>
             </div>
+            @error('name')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
-            <!-- Email Address -->
-            <div style="margin-top: 15px;">
-                <label for="email">Email</label>
-                <input id="email" type="email" name="email" value="{{ old('email') }}" required>
-                @error('email')
-<div class="error">{{ $message }}</div>
-                @enderror
+            <!-- Email -->
+            <div class="input-group">
+                <input id="email" type="email" name="email" value="{{ old('email') }}" placeholder="Email" required>
             </div>
+            @error('email')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
             <!-- Role -->
-            <div style="margin-top: 15px;">
-                <label for="role">Role</label>
+            <div class="input-group">
                 <select id="role" name="role" required>
+                    <option value="" disabled selected>Select Role</option>
                     <option value="supplier" {{ old('role') == 'supplier' ? 'selected' : '' }}>Supplier</option>
                     <option value="pharmacy" {{ old('role') == 'pharmacy' ? 'selected' : '' }}>Pharmacy</option>
                 </select>
-                @error('role')
-                    <div class="error">{{ $message }}</div>
-                @enderror
             </div>
+            @error('role')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
-            <!– Phone –>
-            <div style="margin-top: 15px;">
-                <label for="phone">Phone</label>
-                <input id="phone" type="text" name="phone" value=" old('phone') " required>
-                @error('phone')
-                    <div class="error">message }}</div>
-                @enderror
+            <!-- Phone -->
+            <div class="input-group">
+                <input id="phone" type="text" name="phone" value="{{ old('phone') }}" placeholder="Phone" required>
             </div>
+            @error('phone')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
             <!-- Password -->
-            <div style="margin-top: 15px;">
-                <label for="password">Password</label>
-                <input id="password" type="password" name="password" required>
-                @error('password')
-[17/05 11:08] ChatGPT: <div class="error">{{ $message }} </div>
-                @enderror
+            <div class="input-group">
+                <input id="password" type="password" name="password" placeholder="Password" required>
             </div>
+            @error('password')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
-            <!– Confirm Password –>
-            <div style="margin-top: 15px;">
-                <label for="password_confirmation">Confirm Password</label>
-                <input id="password_confirmation" type="password" name="password_confirmation" required>
-                @error('password_confirmation')
-                    <div class="error">{{ $message }}}</div>
-                @enderror
+            <!-- Confirm Password -->
+            <div class="input-group">
+                <input id="password_confirmation" type="password" name="password_confirmation" placeholder="Confirm Password" required>
             </div>
+            @error('password_confirmation')
+                <div class="error">{{ $message }}</div>
+            @enderror
 
-            <!-- Bank Account Information (only for suppliers) -->
-            <div id="bank-info" style="margin-top: 15px; display: none;">
-                <label for="banquely_account">Banquely Account</label>
-                <input id="banquely_account" type="text" name="banquely_account" value="{{ old('banquely_account') }}">
+            <!-- Bank Account Info (only for suppliers) -->
+            <div id="bank-info" style="display: none;">
+                <div class="input-group">
+                    <input id="banquely_account" type="text" name="banquely_account" value="{{ old('banquely_account') }}" placeholder="Banquely Account">
+                </div>
                 @error('banquely_account')
                     <div class="error">{{ $message }}</div>
                 @enderror
 
-                <label for="masrafi_account" style="margin-top: 15px;">Masrafi Account</label>
-                <input id="masrafi_account" type="text" name="masrafi_account" value=" old('masrafi_account') ">
+                <div class="input-group">
+                    <input id="masrafi_account" type="text" name="masrafi_account" value="{{ old('masrafi_account') }}" placeholder="Masrafi Account">
+                </div>
                 @error('masrafi_account')
                     <div class="error">{{ $message }}</div>
-[17/05 11:08] ChatGPT: @enderror
+                @enderror
 
-                <label for="sedade_account" style="margin-top: 15px;">Sedade Account</label>
-                <input id="sedade_account" type="text" name="sedade_account" value="{{ old('sedade_account') }}">
+                <div class="input-group">
+                    <input id="sedade_account" type="text" name="sedade_account" value="{{ old('sedade_account') }}" placeholder="Sedade Account">
+                </div>
                 @error('sedade_account')
                     <div class="error">{{ $message }}</div>
                 @enderror
             </div>
 
-            <div style="margin-top: 20px;">
+            <div class="actions" style="margin-top: 20px;">
                 <button type="submit">Register</button>
             </div>
         </form>
     </div>
+</div>
 
-    <script>
-        // Use JavaScript to show or hide bank information fields based on the selected role
-        document.getElementById('role').addEventListener('change', function() {
-            if (this.value === 'supplier') {
-                document.getElementById('bank-info').style.display = 'block';
-            } else {
-                document.getElementById('bank-info').style.display = 'none';
-            }
-        });
+<script>
+    // Show/hide bank info based on role
+    const roleSelect = document.getElementById('role');
+    const bankInfo = document.getElementById('bank-info');
 
-        // Initialize the role to show/hide bank information when page loads
-        if (document.getElementById('role').value === 'supplier') {
-            document.getElementById('bank-info').style.display = 'block';
+    function toggleBankInfo() {
+        if (roleSelect.value === 'supplier') {
+            bankInfo.style.display = 'block';
+        } else {
+            bankInfo.style.display = 'none';
         }
-    </script>
+    }
+
+    roleSelect.addEventListener('change', toggleBankInfo);
+    window.addEventListener('DOMContentLoaded', toggleBankInfo);
+</script>
 @endsection

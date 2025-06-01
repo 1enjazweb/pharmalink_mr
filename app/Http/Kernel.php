@@ -16,6 +16,7 @@ class Kernel extends HttpKernel
     protected $routeMiddleware = [
         // ...
         'role' => \App\Http\Middleware\RoleMiddleware::class,
+'admin' => \App\Http\Middleware\AdminAuth::class,
 
         'redirect.role' => \App\Http\Middleware\RedirectByRole::class,
     ];
