@@ -1,0 +1,1003 @@
+name,description,manufacturer,category
+Paroxetine,Antidépresseur,NeuroPharma,Psychiatry
+Levothyroxine,Hormone thyroïdienne,HealthPlus,Endocrinology
+Fluoxetine,Antidépresseur,MedLife,Psychiatry
+Clarithromycin,Antibiotique,PharmaCorp,Antibiotic
+Metoprolol,Antihypertenseur,CardioHealth,Cardiovascular
+Ranitidine,Antiacide,MedLife,Gastrointestinal
+Sertraline,Antidépresseur,NeuroPharma,Psychiatry
+Amlodipine,Antihypertenseur,CardioHealth,Cardiovascular
+Hydrocortisone,Corticostéroïde,HealthPlus,Anti-inflammatory
+Clindamycin,Antibiotique,PharmaCorp,Antibiotic
+Lisinopril,Antihypertenseur,CardioHealth,Cardiovascular
+Simvastatin,Hypocholestérolémiant,MedLife,Cardiovascular
+Montelukast,Anti-allergique,AllergoPharma,Respiratory
+Doxycycline,Antibiotique,PharmaCorp,Antibiotic
+Baclofen,Myorelaxant,MedLife,Nervous system
+Diclofenac,Anti-inflammatoire,HealthPlus,Anti-inflammatory
+Lamotrigine,Antiépileptique,NeuroPharma,Nervous system
+Propranolol,Antihypertenseur,CardioHealth,Cardiovascular
+Risperidone,Antipsychotique,NeuroPharma,Psychiatry
+Zolpidem,Hypnotique,HealthPlus,Nervous system
+name,description,manufacturer,category
+Omeprazole,Inhibiteur de la pompe à protons,GastroPharma,Gastrointestinal
+Atorvastatin,Hypocholestérolémiant,Medix,Cardiovascular
+Ciprofloxacin,Antibiotique,PharmaNova,Antibiotic
+Atenolol,Bêta-bloquant,CardioCare,Cardiovascular
+Esomeprazole,Inhibiteur de la pompe à protons,Medix,Gastrointestinal
+Cetirizine,Antihistaminique,AllergoPharma,Respiratory
+Azithromycin,Antibiotique,PharmaNova,Antibiotic
+Furosemide,Diurétique,CardioCare,Cardiovascular
+Gabapentin,Anticonvulsivant,NeuroPharma,Nervous system
+Tamsulosin,Alpha-bloquant,UroMed,Urology
+Losartan,Antihypertenseur,CardioCare,Cardiovascular
+Citalopram,Antidépresseur,Medix,Psychiatry
+Amoxicillin,Antibiotique,PharmaNova,Antibiotic
+Prednisone,Corticostéroïde,HealthPlus,Anti-inflammatory
+Lorazepam,Anxiolytique,NeuroPharma,Psychiatry
+Alprazolam,Anxiolytique,Medix,Psychiatry
+Spironolactone,Diurétique,CardioCare,Cardiovascular
+Meloxicam,Anti-inflammatoire,HealthPlus,Anti-inflammatory
+Loratadine,Antihistaminique,AllergoPharma,Respiratory
+Carbamazepine,Anticonvulsivant,NeuroPharma,Nervous system
+Pantoprazole,Inhibiteur de la pompe Ã  protons,GastroPharma,Gastrointestinal
+Rosuvastatin,HypocholestÃ©rolÃ©miant,Medix,Cardiovascular
+Levofloxacin,Antibiotique,PharmaNova,Antibiotic
+Bisoprolol,BÃªta-bloquant,CardioCare,Cardiovascular
+Lansoprazole,Inhibiteur de la pompe Ã  protons,Medix,Gastrointestinal
+Fexofenadine,Antihistaminique,AllergoPharma,Respiratory
+Erythromycin,Antibiotique,PharmaNova,Antibiotic
+Hydrochlorothiazide,DiurÃ©tique,CardioCare,Cardiovascular
+Pregabalin,Anticonvulsivant,NeuroPharma,Nervous system
+Doxazosin,Alpha-bloquant,UroMed,Urology
+Valsartan,Antihypertenseur,CardioCare,Cardiovascular
+Escitalopram,AntidÃ©presseur,Medix,Psychiatry
+Clavulanic acid,Antibiotique,PharmaNova,Antibiotic
+Methylprednisolone,CorticostÃ©roÃ¯de,HealthPlus,Anti-inflammatory
+Diazepam,Anxiolytique,NeuroPharma,Psychiatry
+Clonazepam,Anxiolytique,Medix,Psychiatry
+Indapamide,DiurÃ©tique,CardioCare,Cardiovascular
+Piroxicam,Anti-inflammatoire,HealthPlus,Anti-inflammatory
+Desloratadine,Antihistaminique,AllergoPharma,Respiratory
+Valproate,Anticonvulsivant,NeuroPharma,Nervous system
+Rabeprazole,Inhibiteur de la pompe Ã  protons,GastroPharma,Gastrointestinal
+Simvastatin,HypocholestÃ©rolÃ©miant,Medix,Cardiovascular
+Ofloxacin,Antibiotique,PharmaNova,Antibiotic
+Nebivolol,BÃªta-bloquant,CardioCare,Cardiovascular
+Dexlansoprazole,Inhibiteur de la pompe Ã  protons,Medix,Gastrointestinal
+Levocetirizine,Antihistaminique,AllergoPharma,Respiratory
+Tetracycline,Antibiotique,PharmaNova,Antibiotic
+Chlorthalidone,DiurÃ©tique,CardioCare,Cardiovascular
+Topiramate,Anticonvulsivant,NeuroPharma,Nervous system
+Terazosin,Alpha-bloquant,UroMed,Urology
+Telmisartan,Antihypertenseur,CardioCare,Cardiovascular
+Nortriptyline,AntidÃ©presseur,Medix,Psychiatry
+Ampicillin,Antibiotique,PharmaNova,Antibiotic
+Betamethasone,CorticostÃ©roÃ¯de,HealthPlus,Anti-inflammatory
+Oxazepam,Anxiolytique,NeuroPharma,Psychiatry
+Midazolam,Anxiolytique,Medix,Psychiatry
+Torasemide,DiurÃ©tique,CardioCare,Cardiovascular
+Ketoprofen,Anti-inflammatoire,HealthPlus,Anti-inflammatory
+Mizolastine,Antihistaminique,AllergoPharma,Respiratory
+Phenytoin,Anticonvulsivant,NeuroPharma,Nervous system
+Esomeprazole,Inhibiteur de la pompe Ã  protons,GastroPharma,Gastrointestinal
+Pravastatin,HypocholestÃ©rolÃ©miant,Medix,Cardiovascular
+Gentamicin,Antibiotique,PharmaNova,Antibiotic
+Carvedilol,BÃªta-bloquant,CardioCare,Cardiovascular
+Ilaprazole,Inhibiteur de la pompe Ã  protons,Medix,Gastrointestinal
+Rupatadine,Antihistaminique,AllergoPharma,Respiratory
+Linezolid,Antibiotique,PharmaNova,Antibiotic
+Eplerenone,DiurÃ©tique,CardioCare,Cardiovascular
+Lacosamide,Anticonvulsivant,NeuroPharma,Nervous system
+Silodosin,Alpha-bloquant,UroMed,Urology
+Olmesartan,Antihypertenseur,CardioCare,Cardiovascular
+Bupropion,AntidÃ©presseur,Medix,Psychiatry
+Cephalexin,Antibiotique,PharmaNova,Antibiotic
+Dexamethasone,CorticostÃ©roÃ¯de,HealthPlus,Anti-inflammatory
+Temazepam,Anxiolytique,NeuroPharma,Psychiatry
+Triazolam,Anxiolytique,Medix,Psychiatry
+Bumetanide,DiurÃ©tique,CardioCare,Cardiovascular
+Naproxen,Anti-inflammatoire,HealthPlus,Anti-inflammatory
+Bilastine,Antihistaminique,AllergoPharma,Respiratory
+Lamotrigine,Anticonvulsivant,NeuroPharma,Nervous system
+name,description,manufacturer,category
+Amoxicin,Inhibiteur de la pompe Ã  protons,HealthPlus,Cardiovascular
+Loralone,Antibiotique,NeuroPharma,Nervous system
+Neuromed,Anticonvulsivant,HealthPlus,Anti-inflammatory
+Dolozole,Antibiotique,AllergoPharma,Anti-inflammatory
+Vitamox,Antibiotique,PharmaNova,Anti-inflammatory
+Lorazol,Antihypertenseur,Medix,Cardiovascular
+Loramox,Antibiotique,HealthPlus,Gastrointestinal
+Loraxan,Antibiotique,HealthPlus,Respiratory
+Cefamox,AntidÃ©presseur,GastroPharma,Nervous system
+Allermed,Inhibiteur de la pompe Ã  protons,Medix,Urology
+Gastromox,Antihypertenseur,UroMed,Nervous system
+Cardiocin,CorticostÃ©roÃ¯de,CardioCare,Antibiotic
+Amoxilone,Anticonvulsivant,PharmaNova,Nervous system
+Gastrozole,CorticostÃ©roÃ¯de,HealthPlus,Urology
+Dololone,CorticostÃ©roÃ¯de,PharmaNova,Respiratory
+Gastrozol,Anti-inflammatoire,PharmaNova,Psychiatry
+Cefacin,Antihistaminique,Medix,Anti-inflammatory
+Loraline,Anticonvulsivant,CardioCare,Respiratory
+Cardiodine,CorticostÃ©roÃ¯de,PharmaNova,Nervous system
+Cefamed,Inhibiteur de la pompe Ã  protons,GastroPharma,Nervous system
+Cefamox,Antibiotique,UroMed,Cardiovascular
+Neuromed,Anticonvulsivant,CardioCare,Cardiovascular
+Loralone,AntidÃ©presseur,Medix,Respiratory
+Vitaline,Anti-inflammatoire,UroMed,Gastrointestinal
+Gastropan,Inhibiteur de la pompe Ã  protons,UroMed,Nervous system
+Amoxicin,Anti-inflammatoire,PharmaNova,Nervous system
+Dolomed,Anti-inflammatoire,Medix,Gastrointestinal
+Dolozol,CorticostÃ©roÃ¯de,CardioCare,Psychiatry
+Vitaxan,Antihistaminique,AllergoPharma,Respiratory
+Cefapan,Antihistaminique,GastroPharma,Respiratory
+Cefazol,DiurÃ©tique,CardioCare,Gastrointestinal
+Vitadine,Anti-inflammatoire,HealthPlus,Gastrointestinal
+Cardiocin,Antihypertenseur,GastroPharma,Respiratory
+Gastroline,Antibiotique,Medix,Anti-inflammatory
+Vitazol,Antihistaminique,HealthPlus,Urology
+Gastrocin,Anticonvulsivant,NeuroPharma,Gastrointestinal
+Cardioxan,Antibiotique,NeuroPharma,Nervous system
+Cardiodine,CorticostÃ©roÃ¯de,UroMed,Nervous system
+Loraxan,CorticostÃ©roÃ¯de,NeuroPharma,Anti-inflammatory
+Gastroxan,Anti-inflammatoire,AllergoPharma,Respiratory
+Dermcin,Antihypertenseur,AllergoPharma,Nervous system
+Neurozole,Inhibiteur de la pompe Ã  protons,GastroPharma,Urology
+Cardiomed,Anti-inflammatoire,CardioCare,Antibiotic
+Gastromox,Anxiolytique,NeuroPharma,Gastrointestinal
+Gastromox,CorticostÃ©roÃ¯de,PharmaNova,Respiratory
+Dolomed,CorticostÃ©roÃ¯de,Medix,Gastrointestinal
+Amoxidine,Anti-inflammatoire,HealthPlus,Antibiotic
+Cardiomed,DiurÃ©tique,PharmaNova,Nervous system
+Cardioline,CorticostÃ©roÃ¯de,UroMed,Nervous system
+Vitazole,Antibiotique,HealthPlus,Anti-inflammatory
+Cefapan,Anti-inflammatoire,NeuroPharma,Urology
+Neuromox,Anxiolytique,PharmaNova,Gastrointestinal
+Neuromox,Anti-inflammatoire,GastroPharma,Urology
+Loralone,Antibiotique,CardioCare,Anti-inflammatory
+Cardiodine,Anticonvulsivant,CardioCare,Gastrointestinal
+Neuromed,Antihypertenseur,Medix,Antibiotic
+Vitaline,Anxiolytique,NeuroPharma,Psychiatry
+Dermzole,CorticostÃ©roÃ¯de,AllergoPharma,Antibiotic
+Dolozol,Antihypertenseur,GastroPharma,Urology
+Cefaline,DiurÃ©tique,HealthPlus,Respiratory
+Cardiomed,Anticonvulsivant,CardioCare,Anti-inflammatory
+Cefazole,Antihypertenseur,UroMed,Psychiatry
+Gastrolone,Antihistaminique,UroMed,Antibiotic
+Cefalone,CorticostÃ©roÃ¯de,UroMed,Antibiotic
+Allerxan,CorticostÃ©roÃ¯de,Medix,Antibiotic
+Cardiozole,DiurÃ©tique,UroMed,Anti-inflammatory
+Neurozol,Anti-inflammatoire,CardioCare,Urology
+Amoxixan,Anti-inflammatoire,Medix,Anti-inflammatory
+Dermzol,DiurÃ©tique,AllergoPharma,Nervous system
+Gastroxan,AntidÃ©presseur,PharmaNova,Gastrointestinal
+Dermcin,Anticonvulsivant,CardioCare,Antibiotic
+Vitamox,AntidÃ©presseur,GastroPharma,Gastrointestinal
+Allerpan,Inhibiteur de la pompe Ã  protons,CardioCare,Cardiovascular
+Dermcin,AntidÃ©presseur,PharmaNova,Cardiovascular
+Cardioxan,Anti-inflammatoire,CardioCare,Anti-inflammatory
+Cardioxan,Antihypertenseur,NeuroPharma,Antibiotic
+Lorazol,DiurÃ©tique,HealthPlus,Psychiatry
+Allermox,AntidÃ©presseur,NeuroPharma,Psychiatry
+Loraline,Antihistaminique,CardioCare,Nervous system
+Neurozole,Antibiotique,HealthPlus,Cardiovascular
+Gastrodine,Antihypertenseur,UroMed,Psychiatry
+Cefamox,Antibiotique,UroMed,Respiratory
+Lorapan,Antihistaminique,HealthPlus,Antibiotic
+Dololone,AntidÃ©presseur,PharmaNova,Antibiotic
+Amoximox,Antihistaminique,CardioCare,Antibiotic
+Allermox,DiurÃ©tique,GastroPharma,Urology
+Vitaxan,Anticonvulsivant,HealthPlus,Respiratory
+Amoxixan,AntidÃ©presseur,PharmaNova,Psychiatry
+Cefazol,Anticonvulsivant,NeuroPharma,Anti-inflammatory
+Dermmed,Anti-inflammatoire,AllergoPharma,Nervous system
+Neurocin,Inhibiteur de la pompe Ã  protons,CardioCare,Anti-inflammatory
+Neuromed,Anticonvulsivant,NeuroPharma,Urology
+Allercin,Anticonvulsivant,UroMed,Nervous system
+Cefamox,Antihistaminique,NeuroPharma,Cardiovascular
+Vitaxan,CorticostÃ©roÃ¯de,UroMed,Gastrointestinal
+Lorazole,Anticonvulsivant,NeuroPharma,Urology
+Amoximed,AntidÃ©presseur,CardioCare,Nervous system
+Cefadine,Antibiotique,CardioCare,Nervous system
+Gastrozole,Anxiolytique,AllergoPharma,Antibiotic
+Vitacin,Inhibiteur de la pompe Ã  protons,AllergoPharma,Psychiatry
+Cardiozol,CorticostÃ©roÃ¯de,GastroPharma,Nervous system
+Cardioline,Antihypertenseur,Medix,Cardiovascular
+Vitaline,DiurÃ©tique,PharmaNova,Anti-inflammatory
+Neurocin,Anxiolytique,Medix,Gastrointestinal
+Dololine,Antihypertenseur,Medix,Cardiovascular
+Allerpan,Antihypertenseur,GastroPharma,Cardiovascular
+Neuroline,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Dermpan,Anxiolytique,CardioCare,Psychiatry
+Gastroxan,Anticonvulsivant,AllergoPharma,Respiratory
+Vitaxan,Inhibiteur de la pompe Ã  protons,HealthPlus,Psychiatry
+Allerzole,Antibiotique,AllergoPharma,Urology
+Allerzol,Inhibiteur de la pompe Ã  protons,UroMed,Respiratory
+Neurolone,CorticostÃ©roÃ¯de,HealthPlus,Anti-inflammatory
+Neuromox,Antibiotique,HealthPlus,Antibiotic
+Allercin,Antihypertenseur,CardioCare,Nervous system
+Dermzol,DiurÃ©tique,HealthPlus,Gastrointestinal
+Cefaline,Inhibiteur de la pompe Ã  protons,CardioCare,Cardiovascular
+Allerzole,Antihypertenseur,CardioCare,Cardiovascular
+Allerdine,AntidÃ©presseur,NeuroPharma,Nervous system
+Dermmed,DiurÃ©tique,PharmaNova,Respiratory
+Allermed,Antihypertenseur,PharmaNova,Gastrointestinal
+Gastroline,Antibiotique,HealthPlus,Antibiotic
+Dermmed,AntidÃ©presseur,Medix,Antibiotic
+Vitaxan,CorticostÃ©roÃ¯de,GastroPharma,Nervous system
+Neuromox,Anxiolytique,NeuroPharma,Respiratory
+Cefaxan,Anti-inflammatoire,CardioCare,Antibiotic
+Cardiolone,CorticostÃ©roÃ¯de,PharmaNova,Respiratory
+Allerline,Anticonvulsivant,Medix,Anti-inflammatory
+Vitazole,Antihistaminique,AllergoPharma,Psychiatry
+Amoximox,Inhibiteur de la pompe Ã  protons,AllergoPharma,Antibiotic
+Amoxizol,Antibiotique,PharmaNova,Psychiatry
+Dolocin,Anticonvulsivant,CardioCare,Nervous system
+Vitacin,Inhibiteur de la pompe Ã  protons,Medix,Antibiotic
+Gastrodine,AntidÃ©presseur,Medix,Gastrointestinal
+Cardiomed,Anxiolytique,NeuroPharma,Anti-inflammatory
+Lorapan,DiurÃ©tique,GastroPharma,Gastrointestinal
+Cardiopan,AntidÃ©presseur,AllergoPharma,Anti-inflammatory
+Allerpan,Antibiotique,CardioCare,Psychiatry
+Neurozole,Anti-inflammatoire,Medix,Nervous system
+Amoxixan,Inhibiteur de la pompe Ã  protons,AllergoPharma,Gastrointestinal
+Allerzole,Antibiotique,Medix,Antibiotic
+Dermpan,Antihistaminique,NeuroPharma,Antibiotic
+Cardiozole,DiurÃ©tique,Medix,Cardiovascular
+Cefamox,Anti-inflammatoire,NeuroPharma,Nervous system
+Amoximox,Anticonvulsivant,AllergoPharma,Cardiovascular
+Loradine,Antihistaminique,GastroPharma,Urology
+Vitapan,Anxiolytique,HealthPlus,Antibiotic
+Vitaline,CorticostÃ©roÃ¯de,PharmaNova,Anti-inflammatory
+Gastrozol,Inhibiteur de la pompe Ã  protons,PharmaNova,Urology
+Allercin,Inhibiteur de la pompe Ã  protons,AllergoPharma,Antibiotic
+Amoxipan,Antihistaminique,AllergoPharma,Nervous system
+Cefamed,Anxiolytique,HealthPlus,Anti-inflammatory
+Amoxizole,Anticonvulsivant,AllergoPharma,Nervous system
+Allerline,CorticostÃ©roÃ¯de,HealthPlus,Gastrointestinal
+Loralone,Inhibiteur de la pompe Ã  protons,GastroPharma,Gastrointestinal
+Gastroxan,AntidÃ©presseur,HealthPlus,Respiratory
+Neurolone,Anticonvulsivant,AllergoPharma,Anti-inflammatory
+Loraxan,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Neuroxan,DiurÃ©tique,Medix,Gastrointestinal
+Gastroxan,Anti-inflammatoire,NeuroPharma,Nervous system
+Amoxizole,Anti-inflammatoire,NeuroPharma,Anti-inflammatory
+Gastrodine,DiurÃ©tique,AllergoPharma,Nervous system
+Dolozole,AntidÃ©presseur,AllergoPharma,Nervous system
+Amoxizole,CorticostÃ©roÃ¯de,Medix,Psychiatry
+Neuroline,Antibiotique,NeuroPharma,Psychiatry
+Cefaline,CorticostÃ©roÃ¯de,HealthPlus,Antibiotic
+Vitalone,DiurÃ©tique,PharmaNova,Anti-inflammatory
+Allercin,Inhibiteur de la pompe Ã  protons,CardioCare,Respiratory
+Cardiocin,AntidÃ©presseur,GastroPharma,Urology
+Neuroxan,Antihistaminique,HealthPlus,Psychiatry
+Dermlone,CorticostÃ©roÃ¯de,GastroPharma,Respiratory
+Dermmed,Inhibiteur de la pompe Ã  protons,AllergoPharma,Antibiotic
+Dermcin,CorticostÃ©roÃ¯de,HealthPlus,Anti-inflammatory
+Cardiozol,AntidÃ©presseur,CardioCare,Respiratory
+Vitazole,Antihistaminique,GastroPharma,Cardiovascular
+Gastroline,CorticostÃ©roÃ¯de,HealthPlus,Antibiotic
+Cefadine,Antihypertenseur,GastroPharma,Psychiatry
+Gastropan,Anxiolytique,AllergoPharma,Anti-inflammatory
+Lorapan,Antihypertenseur,UroMed,Urology
+Neurozole,DiurÃ©tique,UroMed,Antibiotic
+Amoxidine,AntidÃ©presseur,HealthPlus,Psychiatry
+Gastroline,Antihistaminique,HealthPlus,Nervous system
+Loraline,Antibiotique,Medix,Nervous system
+Neurodine,Antihistaminique,CardioCare,Nervous system
+Dolodine,Inhibiteur de la pompe Ã  protons,CardioCare,Respiratory
+Doloxan,CorticostÃ©roÃ¯de,UroMed,Psychiatry
+Dermcin,CorticostÃ©roÃ¯de,GastroPharma,Respiratory
+Amoxipan,Anticonvulsivant,UroMed,Anti-inflammatory
+Neuromox,Antibiotique,CardioCare,Anti-inflammatory
+Dermpan,Anticonvulsivant,NeuroPharma,Nervous system
+Neurozole,Antihypertenseur,GastroPharma,Nervous system
+Amoxipan,Anticonvulsivant,UroMed,Anti-inflammatory
+Vitacin,AntidÃ©presseur,AllergoPharma,Nervous system
+Vitacin,Antihistaminique,UroMed,Nervous system
+Dololone,Antibiotique,HealthPlus,Psychiatry
+Allerzole,Antihypertenseur,GastroPharma,Anti-inflammatory
+Gastrodine,Antibiotique,AllergoPharma,Respiratory
+Gastromed,Anti-inflammatoire,NeuroPharma,Urology
+Dolozole,CorticostÃ©roÃ¯de,UroMed,Antibiotic
+Dermxan,Antihypertenseur,HealthPlus,Anti-inflammatory
+Dolomox,Antihistaminique,HealthPlus,Cardiovascular
+Cefamed,Anticonvulsivant,PharmaNova,Respiratory
+Cardioline,DiurÃ©tique,NeuroPharma,Nervous system
+Cardiodine,Antihypertenseur,Medix,Respiratory
+Neurocin,DiurÃ©tique,PharmaNova,Psychiatry
+Allerline,Inhibiteur de la pompe Ã  protons,HealthPlus,Antibiotic
+Lorazole,Antibiotique,CardioCare,Urology
+Dololone,CorticostÃ©roÃ¯de,AllergoPharma,Gastrointestinal
+Cefamed,Inhibiteur de la pompe Ã  protons,Medix,Anti-inflammatory
+Gastrozol,Inhibiteur de la pompe Ã  protons,PharmaNova,Gastrointestinal
+Loramed,Anxiolytique,PharmaNova,Psychiatry
+Neuroxan,Anticonvulsivant,GastroPharma,Anti-inflammatory
+Cardiopan,Anxiolytique,HealthPlus,Psychiatry
+Lorazole,Anticonvulsivant,AllergoPharma,Urology
+Cefazole,Anti-inflammatoire,AllergoPharma,Antibiotic
+Doloxan,Anti-inflammatoire,NeuroPharma,Gastrointestinal
+Dermcin,Antibiotique,GastroPharma,Anti-inflammatory
+Loradine,Antihistaminique,UroMed,Nervous system
+Gastrolone,Antibiotique,UroMed,Nervous system
+Vitaline,Antihypertenseur,GastroPharma,Anti-inflammatory
+Dolozol,CorticostÃ©roÃ¯de,Medix,Urology
+Gastrozole,Anti-inflammatoire,NeuroPharma,Respiratory
+Dolomox,Anxiolytique,GastroPharma,Urology
+Cefaxan,DiurÃ©tique,PharmaNova,Gastrointestinal
+Gastrocin,Anti-inflammatoire,GastroPharma,Urology
+Amoxizol,AntidÃ©presseur,CardioCare,Nervous system
+Allerzol,Antihistaminique,GastroPharma,Gastrointestinal
+Allerline,Inhibiteur de la pompe Ã  protons,Medix,Psychiatry
+Dermzole,CorticostÃ©roÃ¯de,AllergoPharma,Antibiotic
+Neurozol,Anticonvulsivant,Medix,Cardiovascular
+Neuroxan,Antihypertenseur,PharmaNova,Antibiotic
+Dololine,Anti-inflammatoire,NeuroPharma,Antibiotic
+Neurocin,Antihypertenseur,UroMed,Urology
+Dolomox,Antihistaminique,CardioCare,Nervous system
+Dermzole,Inhibiteur de la pompe Ã  protons,PharmaNova,Gastrointestinal
+Gastrozol,Antihypertenseur,AllergoPharma,Antibiotic
+Cardiopan,Anxiolytique,UroMed,Gastrointestinal
+Cefacin,DiurÃ©tique,UroMed,Anti-inflammatory
+Dermcin,Inhibiteur de la pompe Ã  protons,NeuroPharma,Respiratory
+Gastropan,Antihistaminique,GastroPharma,Nervous system
+Cefazole,Inhibiteur de la pompe Ã  protons,Medix,Anti-inflammatory
+Vitazol,Antibiotique,HealthPlus,Psychiatry
+Loramox,Antibiotique,Medix,Antibiotic
+Cefalone,Antihistaminique,GastroPharma,Gastrointestinal
+Allerzole,Inhibiteur de la pompe Ã  protons,AllergoPharma,Urology
+Dermzole,Anticonvulsivant,AllergoPharma,Anti-inflammatory
+Cardiolone,Anticonvulsivant,CardioCare,Respiratory
+Allermox,Anticonvulsivant,GastroPharma,Gastrointestinal
+Amoxizol,Anti-inflammatoire,UroMed,Urology
+Loralone,CorticostÃ©roÃ¯de,UroMed,Gastrointestinal
+Amoxipan,Anticonvulsivant,NeuroPharma,Cardiovascular
+Amoxiline,Anxiolytique,HealthPlus,Psychiatry
+Neuromed,Antihistaminique,AllergoPharma,Cardiovascular
+Neurozole,Anti-inflammatoire,PharmaNova,Cardiovascular
+Cardiolone,CorticostÃ©roÃ¯de,GastroPharma,Gastrointestinal
+Dolomox,Anxiolytique,UroMed,Respiratory
+Dolopan,Antihistaminique,Medix,Antibiotic
+Dolozole,Antihistaminique,GastroPharma,Psychiatry
+Gastrozole,Antibiotique,PharmaNova,Gastrointestinal
+Allerline,Antihypertenseur,CardioCare,Nervous system
+Cardioxan,AntidÃ©presseur,GastroPharma,Psychiatry
+Cardiocin,Antibiotique,NeuroPharma,Anti-inflammatory
+Dololone,Antihypertenseur,CardioCare,Respiratory
+Loracin,Anticonvulsivant,PharmaNova,Cardiovascular
+Vitapan,DiurÃ©tique,HealthPlus,Cardiovascular
+Cardiozol,Anticonvulsivant,GastroPharma,Nervous system
+Gastrodine,Anxiolytique,NeuroPharma,Nervous system
+Allerpan,Antihistaminique,CardioCare,Cardiovascular
+Allerxan,Inhibiteur de la pompe Ã  protons,AllergoPharma,Urology
+Allerline,CorticostÃ©roÃ¯de,Medix,Antibiotic
+Neurolone,Anti-inflammatoire,Medix,Gastrointestinal
+Dermzole,Antihypertenseur,CardioCare,Respiratory
+Vitamed,DiurÃ©tique,GastroPharma,Cardiovascular
+Loralone,Antibiotique,HealthPlus,Urology
+Cefamed,Anxiolytique,HealthPlus,Cardiovascular
+Allerxan,Anticonvulsivant,UroMed,Urology
+Cardioline,Inhibiteur de la pompe Ã  protons,Medix,Respiratory
+Amoximed,Anti-inflammatoire,Medix,Anti-inflammatory
+Amoximox,Anti-inflammatoire,AllergoPharma,Urology
+Vitamed,Inhibiteur de la pompe Ã  protons,NeuroPharma,Gastrointestinal
+Loralone,Antihistaminique,AllergoPharma,Antibiotic
+Lorapan,Inhibiteur de la pompe Ã  protons,NeuroPharma,Antibiotic
+Dermdine,Antihypertenseur,UroMed,Cardiovascular
+Gastrodine,Antihypertenseur,CardioCare,Antibiotic
+Vitaxan,CorticostÃ©roÃ¯de,AllergoPharma,Gastrointestinal
+Neurozol,Antihypertenseur,UroMed,Urology
+Gastroline,Antihypertenseur,AllergoPharma,Cardiovascular
+Neuromed,DiurÃ©tique,Medix,Urology
+Amoxiline,Anti-inflammatoire,Medix,Gastrointestinal
+Gastromox,Antihypertenseur,GastroPharma,Urology
+Loramox,Antihypertenseur,Medix,Psychiatry
+Gastromed,Antibiotique,HealthPlus,Anti-inflammatory
+Cefamox,Anticonvulsivant,AllergoPharma,Cardiovascular
+Cardiocin,DiurÃ©tique,Medix,Psychiatry
+Dolocin,DiurÃ©tique,PharmaNova,Anti-inflammatory
+Gastromox,DiurÃ©tique,CardioCare,Antibiotic
+Dolozole,CorticostÃ©roÃ¯de,UroMed,Respiratory
+Gastromox,CorticostÃ©roÃ¯de,PharmaNova,Urology
+Loramed,DiurÃ©tique,UroMed,Respiratory
+Neuromox,Anticonvulsivant,PharmaNova,Respiratory
+Dermline,Anti-inflammatoire,HealthPlus,Urology
+Vitalone,AntidÃ©presseur,CardioCare,Nervous system
+Allercin,Antibiotique,GastroPharma,Respiratory
+Vitaline,Anti-inflammatoire,UroMed,Antibiotic
+Allerlone,Antihypertenseur,AllergoPharma,Psychiatry
+Amoximed,Anxiolytique,AllergoPharma,Anti-inflammatory
+Loramed,Antihistaminique,GastroPharma,Anti-inflammatory
+Dermpan,Inhibiteur de la pompe Ã  protons,PharmaNova,Gastrointestinal
+Neurolone,Antihypertenseur,HealthPlus,Nervous system
+Amoxizol,Anticonvulsivant,NeuroPharma,Antibiotic
+Amoximox,Inhibiteur de la pompe Ã  protons,AllergoPharma,Urology
+Cardiomed,Antibiotique,CardioCare,Nervous system
+Dermline,Anticonvulsivant,NeuroPharma,Urology
+Dolodine,Inhibiteur de la pompe Ã  protons,HealthPlus,Nervous system
+Neurozol,CorticostÃ©roÃ¯de,GastroPharma,Urology
+Cefamox,CorticostÃ©roÃ¯de,AllergoPharma,Respiratory
+Allerlone,Anti-inflammatoire,HealthPlus,Nervous system
+Neuroline,CorticostÃ©roÃ¯de,Medix,Respiratory
+Vitazole,Anticonvulsivant,NeuroPharma,Gastrointestinal
+Amoxipan,Antihypertenseur,PharmaNova,Anti-inflammatory
+Lorazole,Anti-inflammatoire,UroMed,Psychiatry
+Vitazole,Anxiolytique,PharmaNova,Urology
+Dolomed,DiurÃ©tique,NeuroPharma,Cardiovascular
+Cefalone,Antihypertenseur,HealthPlus,Psychiatry
+Vitaxan,Antihypertenseur,GastroPharma,Gastrointestinal
+Dololone,Antibiotique,CardioCare,Anti-inflammatory
+Cefacin,Antihypertenseur,Medix,Urology
+Cefaline,Antibiotique,PharmaNova,Psychiatry
+Allermed,Anti-inflammatoire,AllergoPharma,Urology
+Vitaxan,AntidÃ©presseur,HealthPlus,Antibiotic
+Lorapan,DiurÃ©tique,Medix,Cardiovascular
+Allerzole,Antibiotique,CardioCare,Psychiatry
+Dermzole,Antibiotique,NeuroPharma,Gastrointestinal
+Amoximed,Antihypertenseur,Medix,Respiratory
+Gastrozole,Antibiotique,UroMed,Anti-inflammatory
+Cardioxan,Inhibiteur de la pompe Ã  protons,NeuroPharma,Gastrointestinal
+Dermdine,AntidÃ©presseur,UroMed,Cardiovascular
+Cefazole,Anti-inflammatoire,UroMed,Antibiotic
+Lorazole,CorticostÃ©roÃ¯de,UroMed,Nervous system
+Allermox,CorticostÃ©roÃ¯de,AllergoPharma,Gastrointestinal
+Cefapan,Inhibiteur de la pompe Ã  protons,GastroPharma,Antibiotic
+Amoxizol,AntidÃ©presseur,Medix,Gastrointestinal
+Allerlone,Antihypertenseur,PharmaNova,Cardiovascular
+Dolozole,CorticostÃ©roÃ¯de,Medix,Psychiatry
+Neuroline,AntidÃ©presseur,CardioCare,Respiratory
+Cardiolone,AntidÃ©presseur,UroMed,Cardiovascular
+Vitalone,DiurÃ©tique,PharmaNova,Anti-inflammatory
+Cefazole,AntidÃ©presseur,NeuroPharma,Cardiovascular
+Amoxipan,Antihypertenseur,GastroPharma,Respiratory
+Cefamed,Anticonvulsivant,Medix,Nervous system
+Gastroxan,Anti-inflammatoire,CardioCare,Anti-inflammatory
+Dolomed,DiurÃ©tique,CardioCare,Gastrointestinal
+Allerzole,Antibiotique,NeuroPharma,Anti-inflammatory
+Doloxan,CorticostÃ©roÃ¯de,UroMed,Anti-inflammatory
+Allerline,CorticostÃ©roÃ¯de,GastroPharma,Antibiotic
+Allercin,Anxiolytique,AllergoPharma,Urology
+Cardioxan,DiurÃ©tique,AllergoPharma,Antibiotic
+Cefacin,AntidÃ©presseur,Medix,Antibiotic
+Dololine,Inhibiteur de la pompe Ã  protons,HealthPlus,Anti-inflammatory
+Vitacin,Antihypertenseur,HealthPlus,Antibiotic
+Dolocin,Anti-inflammatoire,HealthPlus,Psychiatry
+Amoximox,Antibiotique,Medix,Nervous system
+Vitaline,Antihistaminique,PharmaNova,Respiratory
+Loracin,Antihistaminique,AllergoPharma,Cardiovascular
+Loramed,Anticonvulsivant,AllergoPharma,Gastrointestinal
+Neuroline,Antibiotique,PharmaNova,Cardiovascular
+Cefalone,CorticostÃ©roÃ¯de,AllergoPharma,Respiratory
+Allermed,CorticostÃ©roÃ¯de,Medix,Antibiotic
+Dolozol,Anticonvulsivant,NeuroPharma,Cardiovascular
+Allermox,CorticostÃ©roÃ¯de,Medix,Antibiotic
+Gastrolone,Anti-inflammatoire,CardioCare,Psychiatry
+Gastrocin,Antihypertenseur,HealthPlus,Antibiotic
+Neurozole,Anxiolytique,UroMed,Nervous system
+Cardiomox,Antibiotique,PharmaNova,Respiratory
+Amoxiline,Antibiotique,NeuroPharma,Antibiotic
+Neuromox,Antibiotique,AllergoPharma,Psychiatry
+Allercin,Antibiotique,PharmaNova,Nervous system
+Cardiopan,Anxiolytique,Medix,Respiratory
+Neuropan,Anticonvulsivant,HealthPlus,Antibiotic
+Neurocin,CorticostÃ©roÃ¯de,HealthPlus,Respiratory
+Gastroxan,Antihistaminique,GastroPharma,Psychiatry
+Cefamed,Antihypertenseur,HealthPlus,Respiratory
+Cefazol,Antibiotique,CardioCare,Cardiovascular
+Allercin,AntidÃ©presseur,CardioCare,Nervous system
+Dermdine,Antihypertenseur,HealthPlus,Gastrointestinal
+Cefacin,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Allerzole,CorticostÃ©roÃ¯de,NeuroPharma,Cardiovascular
+Allercin,DiurÃ©tique,AllergoPharma,Respiratory
+Loramox,Anxiolytique,PharmaNova,Psychiatry
+Dermcin,CorticostÃ©roÃ¯de,GastroPharma,Psychiatry
+Amoxicin,CorticostÃ©roÃ¯de,PharmaNova,Psychiatry
+Dololone,Antihypertenseur,CardioCare,Psychiatry
+Cardioline,CorticostÃ©roÃ¯de,GastroPharma,Respiratory
+Cefazole,Antibiotique,Medix,Urology
+Dermxan,Antihistaminique,Medix,Urology
+Neurozole,CorticostÃ©roÃ¯de,HealthPlus,Gastrointestinal
+Amoxizole,DiurÃ©tique,UroMed,Gastrointestinal
+Cefalone,Antihistaminique,CardioCare,Cardiovascular
+Vitamox,AntidÃ©presseur,AllergoPharma,Anti-inflammatory
+Allerdine,Anti-inflammatoire,UroMed,Respiratory
+Amoxidine,CorticostÃ©roÃ¯de,Medix,Psychiatry
+Gastrolone,Anticonvulsivant,PharmaNova,Anti-inflammatory
+Loramed,Anticonvulsivant,NeuroPharma,Gastrointestinal
+Loralone,Anticonvulsivant,NeuroPharma,Anti-inflammatory
+Loradine,AntidÃ©presseur,Medix,Anti-inflammatory
+Loradine,Anxiolytique,UroMed,Gastrointestinal
+Neuromed,Anticonvulsivant,Medix,Urology
+Cardiocin,Antibiotique,NeuroPharma,Respiratory
+Gastrozol,AntidÃ©presseur,AllergoPharma,Urology
+Allerdine,DiurÃ©tique,HealthPlus,Gastrointestinal
+Amoxilone,Antihypertenseur,UroMed,Nervous system
+Amoxizole,CorticostÃ©roÃ¯de,Medix,Gastrointestinal
+Amoxipan,AntidÃ©presseur,NeuroPharma,Nervous system
+Vitazole,Antihypertenseur,Medix,Nervous system
+Amoximed,AntidÃ©presseur,GastroPharma,Cardiovascular
+Vitazol,Antihypertenseur,Medix,Gastrointestinal
+Vitazol,Antihistaminique,GastroPharma,Gastrointestinal
+Dololine,Antihypertenseur,HealthPlus,Anti-inflammatory
+Cefamed,Anti-inflammatoire,AllergoPharma,Urology
+Vitadine,Inhibiteur de la pompe Ã  protons,GastroPharma,Anti-inflammatory
+Amoxicin,CorticostÃ©roÃ¯de,GastroPharma,Respiratory
+Vitaxan,Antibiotique,AllergoPharma,Respiratory
+Allermox,Anti-inflammatoire,Medix,Gastrointestinal
+Cefaxan,Anticonvulsivant,AllergoPharma,Antibiotic
+Neurodine,Antihypertenseur,NeuroPharma,Cardiovascular
+Cefazol,CorticostÃ©roÃ¯de,PharmaNova,Nervous system
+Dololone,Inhibiteur de la pompe Ã  protons,Medix,Anti-inflammatory
+Cefaline,CorticostÃ©roÃ¯de,AllergoPharma,Cardiovascular
+Dolocin,Anti-inflammatoire,CardioCare,Nervous system
+Cefadine,CorticostÃ©roÃ¯de,Medix,Nervous system
+Cefalone,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Neurozol,Anticonvulsivant,UroMed,Gastrointestinal
+Doloxan,AntidÃ©presseur,Medix,Antibiotic
+Cefadine,Anxiolytique,Medix,Cardiovascular
+Neuropan,Antihypertenseur,HealthPlus,Gastrointestinal
+Amoxiline,Antihypertenseur,CardioCare,Gastrointestinal
+Dolodine,Anticonvulsivant,PharmaNova,Nervous system
+Dolomed,Antihistaminique,UroMed,Antibiotic
+Amoxidine,Anticonvulsivant,CardioCare,Psychiatry
+Cardiocin,Inhibiteur de la pompe Ã  protons,GastroPharma,Gastrointestinal
+Amoxizol,CorticostÃ©roÃ¯de,NeuroPharma,Gastrointestinal
+Amoxizol,Antibiotique,HealthPlus,Urology
+Cardiomox,DiurÃ©tique,PharmaNova,Gastrointestinal
+Cardiodine,Antihistaminique,NeuroPharma,Cardiovascular
+Dermzol,Anticonvulsivant,HealthPlus,Respiratory
+Cardiozole,Anxiolytique,UroMed,Gastrointestinal
+Lorazole,AntidÃ©presseur,AllergoPharma,Respiratory
+Allermed,Antibiotique,Medix,Nervous system
+Vitamed,Anticonvulsivant,PharmaNova,Cardiovascular
+Cardiomed,Anxiolytique,CardioCare,Antibiotic
+Lorazol,AntidÃ©presseur,PharmaNova,Respiratory
+Neuromox,Antihypertenseur,AllergoPharma,Gastrointestinal
+Cardiozole,Anticonvulsivant,GastroPharma,Antibiotic
+Vitamed,CorticostÃ©roÃ¯de,AllergoPharma,Antibiotic
+Vitapan,Anticonvulsivant,HealthPlus,Nervous system
+Neurozol,Antibiotique,NeuroPharma,Psychiatry
+Cefadine,Anticonvulsivant,PharmaNova,Anti-inflammatory
+Vitazole,CorticostÃ©roÃ¯de,AllergoPharma,Anti-inflammatory
+Cardiozole,Anticonvulsivant,CardioCare,Antibiotic
+Cefamox,Anti-inflammatoire,UroMed,Gastrointestinal
+Cardioline,Antihistaminique,GastroPharma,Psychiatry
+Allerdine,Anti-inflammatoire,PharmaNova,Urology
+Vitamed,Anticonvulsivant,Medix,Urology
+Dermxan,CorticostÃ©roÃ¯de,AllergoPharma,Anti-inflammatory
+Cefacin,CorticostÃ©roÃ¯de,UroMed,Anti-inflammatory
+Cardiocin,Anti-inflammatoire,HealthPlus,Psychiatry
+Neurolone,Anti-inflammatoire,CardioCare,Anti-inflammatory
+Amoximox,DiurÃ©tique,HealthPlus,Nervous system
+Loramed,Inhibiteur de la pompe Ã  protons,PharmaNova,Anti-inflammatory
+Dermpan,Anxiolytique,CardioCare,Urology
+Allercin,AntidÃ©presseur,Medix,Cardiovascular
+Amoxiline,AntidÃ©presseur,Medix,Gastrointestinal
+Vitacin,Anxiolytique,CardioCare,Nervous system
+Gastroxan,Inhibiteur de la pompe Ã  protons,Medix,Respiratory
+Cefacin,AntidÃ©presseur,GastroPharma,Respiratory
+Cefadine,Inhibiteur de la pompe Ã  protons,UroMed,Cardiovascular
+Dermcin,Antihistaminique,PharmaNova,Antibiotic
+Cardiodine,Anti-inflammatoire,GastroPharma,Anti-inflammatory
+Cardioxan,Antibiotique,Medix,Psychiatry
+Cefamed,Anticonvulsivant,AllergoPharma,Antibiotic
+Vitazole,Antihistaminique,HealthPlus,Gastrointestinal
+Cardiozol,Anticonvulsivant,UroMed,Urology
+Vitadine,Anticonvulsivant,PharmaNova,Urology
+Cefaline,Antibiotique,UroMed,Cardiovascular
+Dermlone,AntidÃ©presseur,NeuroPharma,Respiratory
+Lorazol,Anti-inflammatoire,HealthPlus,Respiratory
+Amoxiline,Inhibiteur de la pompe Ã  protons,GastroPharma,Nervous system
+Vitamox,Anticonvulsivant,PharmaNova,Urology
+Allerpan,Inhibiteur de la pompe Ã  protons,HealthPlus,Cardiovascular
+Dermzol,CorticostÃ©roÃ¯de,Medix,Antibiotic
+Cefamox,DiurÃ©tique,HealthPlus,Respiratory
+Dermpan,Anti-inflammatoire,UroMed,Urology
+Cefalone,Antihypertenseur,HealthPlus,Gastrointestinal
+Neuropan,Antihypertenseur,CardioCare,Nervous system
+Dolodine,AntidÃ©presseur,HealthPlus,Urology
+Lorapan,Anti-inflammatoire,AllergoPharma,Gastrointestinal
+Amoxipan,Antihistaminique,GastroPharma,Respiratory
+Cefalone,Antihistaminique,HealthPlus,Gastrointestinal
+Dolocin,Anticonvulsivant,PharmaNova,Respiratory
+Neurolone,Inhibiteur de la pompe Ã  protons,CardioCare,Psychiatry
+Loraxan,AntidÃ©presseur,HealthPlus,Respiratory
+Amoximed,Antihypertenseur,HealthPlus,Antibiotic
+Amoxizol,AntidÃ©presseur,AllergoPharma,Psychiatry
+Cefamed,Anxiolytique,NeuroPharma,Anti-inflammatory
+Allermox,Anticonvulsivant,PharmaNova,Respiratory
+Dolozol,Antihypertenseur,Medix,Nervous system
+Allermox,DiurÃ©tique,Medix,Psychiatry
+Neurodine,AntidÃ©presseur,UroMed,Antibiotic
+Gastropan,Anxiolytique,NeuroPharma,Anti-inflammatory
+Loraline,AntidÃ©presseur,NeuroPharma,Cardiovascular
+Dololone,Anticonvulsivant,PharmaNova,Cardiovascular
+Vitazol,Anxiolytique,AllergoPharma,Antibiotic
+Loramox,Anxiolytique,AllergoPharma,Respiratory
+Dolomox,Inhibiteur de la pompe Ã  protons,NeuroPharma,Psychiatry
+Gastromed,DiurÃ©tique,AllergoPharma,Antibiotic
+Allermed,Anticonvulsivant,Medix,Urology
+Dermdine,Inhibiteur de la pompe Ã  protons,HealthPlus,Respiratory
+Gastromox,Anticonvulsivant,PharmaNova,Gastrointestinal
+Cefapan,Antihypertenseur,NeuroPharma,Anti-inflammatory
+Cardiocin,Anti-inflammatoire,PharmaNova,Psychiatry
+Cefamed,Inhibiteur de la pompe Ã  protons,NeuroPharma,Psychiatry
+Vitadine,Anxiolytique,NeuroPharma,Anti-inflammatory
+Allerxan,Anticonvulsivant,CardioCare,Psychiatry
+Cardiolone,Anti-inflammatoire,Medix,Respiratory
+Cefamed,Antihypertenseur,Medix,Anti-inflammatory
+Amoxizol,Anti-inflammatoire,UroMed,Urology
+Cardiolone,Anxiolytique,UroMed,Nervous system
+Neurozol,Antibiotique,Medix,Urology
+Loraline,Antihistaminique,HealthPlus,Antibiotic
+Cardiozol,Anticonvulsivant,CardioCare,Respiratory
+Neuropan,DiurÃ©tique,NeuroPharma,Respiratory
+Cefacin,Anticonvulsivant,PharmaNova,Anti-inflammatory
+Doloxan,Antibiotique,HealthPlus,Cardiovascular
+Dermmox,Antihistaminique,NeuroPharma,Cardiovascular
+Dolodine,AntidÃ©presseur,AllergoPharma,Nervous system
+Dermzole,CorticostÃ©roÃ¯de,UroMed,Respiratory
+Allercin,Inhibiteur de la pompe Ã  protons,Medix,Nervous system
+Neurodine,Antihistaminique,NeuroPharma,Respiratory
+Dolodine,Antibiotique,PharmaNova,Antibiotic
+Dolozole,DiurÃ©tique,CardioCare,Nervous system
+Cefamed,Anticonvulsivant,PharmaNova,Antibiotic
+Neuromox,Antibiotique,AllergoPharma,Gastrointestinal
+Cefacin,AntidÃ©presseur,PharmaNova,Antibiotic
+Vitaline,CorticostÃ©roÃ¯de,PharmaNova,Nervous system
+Lorazole,Anticonvulsivant,HealthPlus,Cardiovascular
+Neuroxan,AntidÃ©presseur,HealthPlus,Antibiotic
+Dermzole,Anticonvulsivant,Medix,Psychiatry
+Amoxixan,Anxiolytique,HealthPlus,Psychiatry
+Amoximox,CorticostÃ©roÃ¯de,GastroPharma,Cardiovascular
+Vitamed,Inhibiteur de la pompe Ã  protons,AllergoPharma,Gastrointestinal
+Vitalone,Antihypertenseur,AllergoPharma,Respiratory
+Gastrolone,DiurÃ©tique,CardioCare,Anti-inflammatory
+Vitazole,Anticonvulsivant,UroMed,Urology
+Neuroxan,DiurÃ©tique,AllergoPharma,Urology
+Amoxidine,DiurÃ©tique,Medix,Anti-inflammatory
+Cefazole,Antihistaminique,Medix,Urology
+Gastrodine,Anti-inflammatoire,Medix,Urology
+Loracin,CorticostÃ©roÃ¯de,UroMed,Antibiotic
+Amoxicin,Anticonvulsivant,HealthPlus,Psychiatry
+Amoximox,Antibiotique,UroMed,Urology
+Cardioxan,Anxiolytique,CardioCare,Cardiovascular
+Loraxan,Anxiolytique,Medix,Anti-inflammatory
+Allerpan,DiurÃ©tique,CardioCare,Respiratory
+Cardiodine,Antihistaminique,Medix,Antibiotic
+Allerxan,Anti-inflammatoire,CardioCare,Respiratory
+Gastromox,Anxiolytique,UroMed,Gastrointestinal
+Vitalone,Antibiotique,PharmaNova,Psychiatry
+Dolozol,Anti-inflammatoire,NeuroPharma,Psychiatry
+Cardioxan,AntidÃ©presseur,PharmaNova,Nervous system
+Dolozol,Anti-inflammatoire,HealthPlus,Respiratory
+Cefacin,Anticonvulsivant,CardioCare,Gastrointestinal
+Vitaxan,DiurÃ©tique,NeuroPharma,Nervous system
+Allerzole,Anxiolytique,NeuroPharma,Gastrointestinal
+Vitamox,Antihistaminique,CardioCare,Psychiatry
+Loraline,DiurÃ©tique,PharmaNova,Gastrointestinal
+Gastrodine,Antihistaminique,UroMed,Cardiovascular
+Neurozol,Antihypertenseur,AllergoPharma,Nervous system
+Cefapan,DiurÃ©tique,CardioCare,Antibiotic
+Gastroxan,DiurÃ©tique,UroMed,Urology
+Vitaline,Anti-inflammatoire,HealthPlus,Respiratory
+Cefacin,Anxiolytique,Medix,Respiratory
+Amoximed,CorticostÃ©roÃ¯de,HealthPlus,Nervous system
+Amoxidine,Antihistaminique,CardioCare,Cardiovascular
+Allercin,Anticonvulsivant,GastroPharma,Gastrointestinal
+Allercin,Antihypertenseur,AllergoPharma,Urology
+Neuromed,DiurÃ©tique,UroMed,Nervous system
+Dolomox,DiurÃ©tique,NeuroPharma,Psychiatry
+Neuroxan,Antibiotique,UroMed,Nervous system
+Neuromox,Antihypertenseur,HealthPlus,Gastrointestinal
+Cefaxan,DiurÃ©tique,Medix,Cardiovascular
+Vitamox,Anti-inflammatoire,HealthPlus,Nervous system
+Dermpan,Anxiolytique,HealthPlus,Cardiovascular
+Loralone,Inhibiteur de la pompe Ã  protons,NeuroPharma,Gastrointestinal
+Vitadine,Anxiolytique,HealthPlus,Psychiatry
+Dermcin,Antihistaminique,GastroPharma,Cardiovascular
+Neurodine,Antibiotique,AllergoPharma,Respiratory
+Neurozol,Antihypertenseur,UroMed,Cardiovascular
+Allerzol,CorticostÃ©roÃ¯de,CardioCare,Respiratory
+Amoxiline,Anticonvulsivant,PharmaNova,Antibiotic
+Lorazole,Inhibiteur de la pompe Ã  protons,UroMed,Urology
+Dolozol,CorticostÃ©roÃ¯de,CardioCare,Respiratory
+Vitapan,Antihistaminique,UroMed,Urology
+Amoxixan,Antibiotique,GastroPharma,Gastrointestinal
+Cardioline,Antihistaminique,Medix,Psychiatry
+Doloxan,Anxiolytique,GastroPharma,Antibiotic
+Gastromed,Anxiolytique,GastroPharma,Gastrointestinal
+Loradine,Antihypertenseur,PharmaNova,Urology
+Cefazole,Antihypertenseur,GastroPharma,Respiratory
+Lorapan,Inhibiteur de la pompe Ã  protons,AllergoPharma,Nervous system
+Dermmox,Anticonvulsivant,AllergoPharma,Antibiotic
+Gastrolone,Antihistaminique,AllergoPharma,Respiratory
+Amoxicin,AntidÃ©presseur,UroMed,Antibiotic
+Vitapan,Antihistaminique,HealthPlus,Gastrointestinal
+Cefazol,Anticonvulsivant,UroMed,Antibiotic
+Allermed,Antibiotique,GastroPharma,Nervous system
+Vitapan,DiurÃ©tique,HealthPlus,Urology
+Cefamed,Antihypertenseur,CardioCare,Respiratory
+Neuropan,AntidÃ©presseur,Medix,Cardiovascular
+Cefazol,DiurÃ©tique,AllergoPharma,Nervous system
+Vitamox,CorticostÃ©roÃ¯de,CardioCare,Cardiovascular
+Amoxizole,Antihypertenseur,GastroPharma,Psychiatry
+Dololone,Antihypertenseur,NeuroPharma,Anti-inflammatory
+Cefaxan,Antihypertenseur,CardioCare,Nervous system
+Dermxan,Antihypertenseur,NeuroPharma,Nervous system
+Dermzole,Anti-inflammatoire,CardioCare,Gastrointestinal
+Gastrolone,CorticostÃ©roÃ¯de,AllergoPharma,Gastrointestinal
+Cefaxan,Antihypertenseur,Medix,Cardiovascular
+Cardiodine,Antihistaminique,HealthPlus,Gastrointestinal
+Allercin,Antihypertenseur,PharmaNova,Psychiatry
+Gastroline,Anticonvulsivant,GastroPharma,Antibiotic
+Cefazol,AntidÃ©presseur,PharmaNova,Gastrointestinal
+Allerzole,Antibiotique,UroMed,Antibiotic
+Loralone,Antihistaminique,HealthPlus,Antibiotic
+Neurodine,Antibiotique,AllergoPharma,Cardiovascular
+Loralone,Antibiotique,GastroPharma,Cardiovascular
+Lorazol,Anti-inflammatoire,HealthPlus,Cardiovascular
+Allermox,CorticostÃ©roÃ¯de,CardioCare,Cardiovascular
+Neuromox,CorticostÃ©roÃ¯de,Medix,Cardiovascular
+Vitamox,Antihypertenseur,Medix,Gastrointestinal
+Lorapan,AntidÃ©presseur,AllergoPharma,Nervous system
+Vitalone,Anticonvulsivant,AllergoPharma,Cardiovascular
+Cefaxan,Antibiotique,UroMed,Urology
+Neurozole,CorticostÃ©roÃ¯de,UroMed,Respiratory
+Allerxan,Anti-inflammatoire,HealthPlus,Nervous system
+Cardiolone,Antihypertenseur,GastroPharma,Gastrointestinal
+Cardioline,CorticostÃ©roÃ¯de,UroMed,Cardiovascular
+Vitaline,Antibiotique,CardioCare,Urology
+Lorazol,CorticostÃ©roÃ¯de,AllergoPharma,Urology
+Allerline,Anti-inflammatoire,AllergoPharma,Cardiovascular
+Loraline,CorticostÃ©roÃ¯de,HealthPlus,Cardiovascular
+Amoxilone,CorticostÃ©roÃ¯de,GastroPharma,Urology
+Dolopan,Antibiotique,NeuroPharma,Psychiatry
+Gastropan,Antibiotique,GastroPharma,Cardiovascular
+Cardiocin,Inhibiteur de la pompe Ã  protons,AllergoPharma,Urology
+Gastroxan,Antihistaminique,AllergoPharma,Cardiovascular
+Loraxan,Anticonvulsivant,CardioCare,Antibiotic
+Dermmox,CorticostÃ©roÃ¯de,PharmaNova,Anti-inflammatory
+Amoxipan,DiurÃ©tique,UroMed,Respiratory
+Dolomed,CorticostÃ©roÃ¯de,AllergoPharma,Respiratory
+Dermzole,Anti-inflammatoire,HealthPlus,Antibiotic
+Dermmed,Anticonvulsivant,Medix,Urology
+Cefazol,Anticonvulsivant,GastroPharma,Anti-inflammatory
+Amoxipan,Anticonvulsivant,Medix,Antibiotic
+Vitamox,Inhibiteur de la pompe Ã  protons,NeuroPharma,Gastrointestinal
+Lorapan,Inhibiteur de la pompe Ã  protons,HealthPlus,Nervous system
+Cefazole,Antihistaminique,AllergoPharma,Antibiotic
+Dolodine,Inhibiteur de la pompe Ã  protons,AllergoPharma,Urology
+Dolopan,Anxiolytique,Medix,Respiratory
+Neurozole,Antihypertenseur,Medix,Urology
+Neurocin,DiurÃ©tique,HealthPlus,Antibiotic
+Dermzol,Anticonvulsivant,AllergoPharma,Nervous system
+Loraline,DiurÃ©tique,GastroPharma,Urology
+Dermline,AntidÃ©presseur,AllergoPharma,Anti-inflammatory
+Vitadine,Antihistaminique,UroMed,Urology
+Cefamed,Antibiotique,PharmaNova,Anti-inflammatory
+Dololine,Anxiolytique,AllergoPharma,Nervous system
+Dolodine,Anxiolytique,NeuroPharma,Psychiatry
+Allerpan,Inhibiteur de la pompe Ã  protons,GastroPharma,Respiratory
+Amoxiline,Inhibiteur de la pompe Ã  protons,GastroPharma,Nervous system
+Cefalone,Antihistaminique,CardioCare,Gastrointestinal
+Allerdine,Antibiotique,AllergoPharma,Psychiatry
+Vitazol,CorticostÃ©roÃ¯de,AllergoPharma,Nervous system
+Allerlone,DiurÃ©tique,Medix,Psychiatry
+Neurozole,Anxiolytique,GastroPharma,Urology
+Dermpan,AntidÃ©presseur,UroMed,Nervous system
+Vitalone,Anxiolytique,UroMed,Gastrointestinal
+Vitaline,CorticostÃ©roÃ¯de,HealthPlus,Antibiotic
+Dermxan,Anxiolytique,PharmaNova,Antibiotic
+Vitalone,CorticostÃ©roÃ¯de,HealthPlus,Gastrointestinal
+Vitazole,Antibiotique,HealthPlus,Psychiatry
+Dermlone,Antihistaminique,HealthPlus,Gastrointestinal
+Allerpan,DiurÃ©tique,CardioCare,Psychiatry
+Dolozol,Anxiolytique,UroMed,Nervous system
+Neuroline,Antihistaminique,CardioCare,Anti-inflammatory
+Loradine,Inhibiteur de la pompe Ã  protons,PharmaNova,Cardiovascular
+Neuroxan,Inhibiteur de la pompe Ã  protons,HealthPlus,Psychiatry
+Cardioline,Antibiotique,UroMed,Antibiotic
+Allerline,Anxiolytique,GastroPharma,Cardiovascular
+Allerline,AntidÃ©presseur,NeuroPharma,Urology
+Cardiozol,Anxiolytique,HealthPlus,Nervous system
+Allerlone,CorticostÃ©roÃ¯de,AllergoPharma,Anti-inflammatory
+Cefadine,Inhibiteur de la pompe Ã  protons,Medix,Antibiotic
+Vitaline,DiurÃ©tique,GastroPharma,Urology
+Amoxizol,DiurÃ©tique,GastroPharma,Anti-inflammatory
+Allerdine,DiurÃ©tique,NeuroPharma,Urology
+Gastrodine,CorticostÃ©roÃ¯de,CardioCare,Cardiovascular
+Doloxan,Anxiolytique,HealthPlus,Urology
+Vitaline,CorticostÃ©roÃ¯de,CardioCare,Cardiovascular
+Amoxixan,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Vitazole,Antihypertenseur,UroMed,Antibiotic
+Allerpan,DiurÃ©tique,Medix,Urology
+Loracin,AntidÃ©presseur,Medix,Antibiotic
+Dolocin,Antibiotique,CardioCare,Antibiotic
+Vitazol,Antihypertenseur,Medix,Antibiotic
+Vitapan,DiurÃ©tique,GastroPharma,Psychiatry
+Gastroxan,Inhibiteur de la pompe Ã  protons,PharmaNova,Gastrointestinal
+Allerxan,Anxiolytique,AllergoPharma,Nervous system
+Dololine,Anticonvulsivant,UroMed,Gastrointestinal
+Dermzole,AntidÃ©presseur,NeuroPharma,Psychiatry
+Dolodine,Antibiotique,HealthPlus,Gastrointestinal
+Cardiolone,Anxiolytique,AllergoPharma,Cardiovascular
+Vitadine,Anxiolytique,HealthPlus,Respiratory
+Dolozole,Antibiotique,Medix,Respiratory
+Loralone,AntidÃ©presseur,AllergoPharma,Respiratory
+Loralone,Antibiotique,PharmaNova,Gastrointestinal
+Loramed,DiurÃ©tique,GastroPharma,Antibiotic
+Neuropan,Anticonvulsivant,HealthPlus,Gastrointestinal
+Gastroxan,DiurÃ©tique,Medix,Psychiatry
+Allermed,Anticonvulsivant,Medix,Cardiovascular
+Amoxizol,Antihistaminique,PharmaNova,Cardiovascular
+Gastroxan,Inhibiteur de la pompe Ã  protons,Medix,Urology
+Dermmox,CorticostÃ©roÃ¯de,GastroPharma,Gastrointestinal
+Neuroxan,Anxiolytique,PharmaNova,Nervous system
+Dolozol,Inhibiteur de la pompe Ã  protons,CardioCare,Urology
+Loramox,Antihypertenseur,Medix,Cardiovascular
+Gastrozole,Anti-inflammatoire,HealthPlus,Psychiatry
+Dolocin,Anxiolytique,CardioCare,Cardiovascular
+Cardiocin,Anxiolytique,CardioCare,Nervous system
+Amoxilone,DiurÃ©tique,HealthPlus,Urology
+Gastrozol,DiurÃ©tique,UroMed,Psychiatry
+Gastrozole,Anticonvulsivant,AllergoPharma,Gastrointestinal
+Allermed,CorticostÃ©roÃ¯de,HealthPlus,Psychiatry
+Cefaxan,AntidÃ©presseur,Medix,Anti-inflammatory
+Cardiomed,CorticostÃ©roÃ¯de,HealthPlus,Urology
+Allerline,Antibiotique,CardioCare,Nervous system
+Cefazol,Anticonvulsivant,Medix,Psychiatry
+Loracin,Inhibiteur de la pompe Ã  protons,Medix,Anti-inflammatory
+Cardioline,Antibiotique,PharmaNova,Anti-inflammatory
+Vitazole,Anxiolytique,AllergoPharma,Psychiatry
+Neuropan,Anti-inflammatoire,NeuroPharma,Respiratory
+Cefazol,CorticostÃ©roÃ¯de,PharmaNova,Respiratory
+Allerxan,AntidÃ©presseur,GastroPharma,Nervous system
+Dermlone,Antibiotique,NeuroPharma,Psychiatry
+Cardiozole,AntidÃ©presseur,Medix,Gastrointestinal
+Allerline,CorticostÃ©roÃ¯de,PharmaNova,Nervous system
+Gastrolone,AntidÃ©presseur,GastroPharma,Nervous system
+Cefazol,AntidÃ©presseur,Medix,Anti-inflammatory
+Dermzole,Antihistaminique,GastroPharma,Urology
+Gastrozol,DiurÃ©tique,HealthPlus,Psychiatry
+Allerlone,Anxiolytique,UroMed,Urology
+Allerdine,Anti-inflammatoire,Medix,Psychiatry
+Amoxixan,Anti-inflammatoire,HealthPlus,Psychiatry
+Neurozole,AntidÃ©presseur,HealthPlus,Antibiotic
+Neuroxan,Inhibiteur de la pompe Ã  protons,GastroPharma,Cardiovascular
+Vitaline,AntidÃ©presseur,Medix,Cardiovascular
+Neuroxan,DiurÃ©tique,HealthPlus,Cardiovascular
+Amoximox,Antibiotique,AllergoPharma,Respiratory
+Loramox,Antibiotique,NeuroPharma,Psychiatry
+Allercin,Antibiotique,HealthPlus,Psychiatry
+Cardiocin,AntidÃ©presseur,AllergoPharma,Anti-inflammatory
+Vitazole,Anticonvulsivant,UroMed,Anti-inflammatory
+Cardiodine,Inhibiteur de la pompe Ã  protons,AllergoPharma,Anti-inflammatory
+Neurozole,Inhibiteur de la pompe Ã  protons,GastroPharma,Cardiovascular
+Gastropan,Antihypertenseur,GastroPharma,Urology
+Dolomox,DiurÃ©tique,AllergoPharma,Antibiotic
+Cefazol,AntidÃ©presseur,CardioCare,Respiratory
+Amoxixan,Antibiotique,UroMed,Anti-inflammatory
+Cefapan,Anticonvulsivant,UroMed,Cardiovascular
+Vitalone,Anxiolytique,GastroPharma,Cardiovascular
+Vitalone,Antihistaminique,UroMed,Gastrointestinal
+Amoxizol,Antibiotique,GastroPharma,Respiratory
+Allerpan,AntidÃ©presseur,AllergoPharma,Anti-inflammatory
+Lorazol,Inhibiteur de la pompe Ã  protons,HealthPlus,Gastrointestinal
+Vitamox,Inhibiteur de la pompe Ã  protons,UroMed,Psychiatry
+Cefadine,Anticonvulsivant,UroMed,Nervous system
+Dermcin,DiurÃ©tique,HealthPlus,Nervous system
+Cardiozol,Antihypertenseur,AllergoPharma,Gastrointestinal
+Lorazole,Antihistaminique,HealthPlus,Cardiovascular
+Allermox,Anxiolytique,Medix,Antibiotic
+Loraxan,CorticostÃ©roÃ¯de,NeuroPharma,Urology
+Amoxipan,Antibiotique,PharmaNova,Respiratory
+Gastrolone,DiurÃ©tique,PharmaNova,Nervous system
+Cardiozol,AntidÃ©presseur,UroMed,Anti-inflammatory
+Allerzole,CorticostÃ©roÃ¯de,NeuroPharma,Anti-inflammatory
+Neurolone,Antihistaminique,GastroPharma,Gastrointestinal
+Cefazol,Antibiotique,UroMed,Nervous system
+Vitalone,CorticostÃ©roÃ¯de,HealthPlus,Psychiatry
+Gastrodine,Anticonvulsivant,AllergoPharma,Urology
+Dermline,Antihypertenseur,Medix,Anti-inflammatory
+Allercin,Anxiolytique,Medix,Respiratory
+Cardiozol,Antihistaminique,GastroPharma,Psychiatry
+Gastroxan,DiurÃ©tique,NeuroPharma,Cardiovascular
+Amoximox,Anticonvulsivant,UroMed,Urology
+Loraxan,Antihistaminique,UroMed,Antibiotic
+Cardiopan,CorticostÃ©roÃ¯de,UroMed,Respiratory
+Vitamox,CorticostÃ©roÃ¯de,NeuroPharma,Anti-inflammatory
+Amoxilone,Antihistaminique,PharmaNova,Respiratory
+Lorazol,Anti-inflammatoire,PharmaNova,Urology
+Amoximox,Anxiolytique,UroMed,Cardiovascular
+Dolomox,CorticostÃ©roÃ¯de,CardioCare,Psychiatry
+Cardiopan,Anxiolytique,Medix,Antibiotic
+Loracin,Anti-inflammatoire,CardioCare,Nervous system
+Gastromox,Antibiotique,CardioCare,Antibiotic
+Neuroline,Inhibiteur de la pompe Ã  protons,AllergoPharma,Cardiovascular
+Dermzole,Anti-inflammatoire,NeuroPharma,Antibiotic
+Neuropan,Antibiotique,AllergoPharma,Cardiovascular
+Gastrodine,Anti-inflammatoire,GastroPharma,Anti-inflammatory
+Vitamed,Anticonvulsivant,NeuroPharma,Anti-inflammatory
+Allerzol,CorticostÃ©roÃ¯de,NeuroPharma,Urology
+Gastromox,DiurÃ©tique,GastroPharma,Anti-inflammatory
+Gastromed,AntidÃ©presseur,HealthPlus,Respiratory
+Allerzole,Antihypertenseur,PharmaNova,Psychiatry
+Cefacin,Anxiolytique,NeuroPharma,Urology
+Lorapan,Anti-inflammatoire,CardioCare,Gastrointestinal
+Allerlone,DiurÃ©tique,AllergoPharma,Cardiovascular
+Dolomox,Anxiolytique,HealthPlus,Nervous system
+Cefamed,Antibiotique,AllergoPharma,Antibiotic
+Cefaxan,DiurÃ©tique,GastroPharma,Anti-inflammatory
+Cefadine,AntidÃ©presseur,AllergoPharma,Respiratory
+Amoxizole,Inhibiteur de la pompe Ã  protons,CardioCare,Urology
+Neurozol,CorticostÃ©roÃ¯de,HealthPlus,Respiratory
+Vitalone,Antibiotique,NeuroPharma,Psychiatry
+Dolocin,Anti-inflammatoire,HealthPlus,Cardiovascular
+Loralone,Anticonvulsivant,UroMed,Gastrointestinal
+Dolocin,CorticostÃ©roÃ¯de,PharmaNova,Respiratory
+Cefacin,Anxiolytique,NeuroPharma,Cardiovascular
+Cardioline,Antihistaminique,PharmaNova,Anti-inflammatory
+Allerpan,Antihypertenseur,Medix,Psychiatry
+Neurozol,Anxiolytique,PharmaNova,Respiratory
+Cardiomed,Anti-inflammatoire,PharmaNova,Psychiatry
+Loramed,Antibiotique,Medix,Gastrointestinal
+Amoxizole,Antibiotique,UroMed,Antibiotic
+Loraxan,Anxiolytique,UroMed,Nervous system
+Vitamed,DiurÃ©tique,CardioCare,Cardiovascular
+Amoxizole,Antihistaminique,GastroPharma,Urology
+Allerzole,Anticonvulsivant,UroMed,Anti-inflammatory
+Gastroxan,Antibiotique,CardioCare,Psychiatry
+Dermzol,Antibiotique,CardioCare,Respiratory
+Dermmed,CorticostÃ©roÃ¯de,PharmaNova,Cardiovascular
+Gastrolone,Antibiotique,PharmaNova,Respiratory
+Allermed,Antibiotique,GastroPharma,Urology
+Cefamed,Anxiolytique,CardioCare,Respiratory
+Amoxizole,CorticostÃ©roÃ¯de,Medix,Respiratory
+Gastrozole,Inhibiteur de la pompe Ã  protons,UroMed,Respiratory
+Lorazole,Anticonvulsivant,NeuroPharma,Respiratory
+Neuroxan,Antihypertenseur,CardioCare,Urology
+Cardioxan,CorticostÃ©roÃ¯de,PharmaNova,Cardiovascular
+Loramox,Anti-inflammatoire,PharmaNova,Psychiatry
+Gastrocin,DiurÃ©tique,UroMed,Urology
+Vitalone,Inhibiteur de la pompe Ã  protons,HealthPlus,Gastrointestinal
+Cardiopan,DiurÃ©tique,Medix,Psychiatry
+Loralone,DiurÃ©tique,PharmaNova,Psychiatry
+Loralone,Inhibiteur de la pompe Ã  protons,CardioCare,Respiratory
+Dermlone,DiurÃ©tique,PharmaNova,Psychiatry
+Cardiomed,CorticostÃ©roÃ¯de,GastroPharma,Urology
+Amoxipan,Anti-inflammatoire,PharmaNova,Anti-inflammatory
+Cardioline,Anticonvulsivant,GastroPharma,Anti-inflammatory
+Allermox,Anxiolytique,AllergoPharma,Antibiotic
+Gastrozole,DiurÃ©tique,NeuroPharma,Urology
+Dermdine,Inhibiteur de la pompe Ã  protons,AllergoPharma,Anti-inflammatory
+Lorazol,Antihypertenseur,PharmaNova,Respiratory
+Dermxan,Anticonvulsivant,CardioCare,Respiratory
+Lorazole,CorticostÃ©roÃ¯de,CardioCare,Urology
+Dermmox,Antihypertenseur,UroMed,Respiratory
+Allerpan,Antibiotique,PharmaNova,Gastrointestinal
+Dolomed,Inhibiteur de la pompe Ã  protons,CardioCare,Psychiatry
+Cefaxan,Anxiolytique,GastroPharma,Psychiatry
+Dermlone,Antihypertenseur,NeuroPharma,Psychiatry
+Amoxizol,DiurÃ©tique,GastroPharma,Psychiatry
+Gastromox,DiurÃ©tique,AllergoPharma,Antibiotic
+Dolozol,Antihistaminique,UroMed,Psychiatry
+Loradine,Anxiolytique,UroMed,Gastrointestinal
+Lorazol,CorticostÃ©roÃ¯de,UroMed,Antibiotic
+Dololine,Antibiotique,GastroPharma,Antibiotic
+Cardiozole,CorticostÃ©roÃ¯de,CardioCare,Urology
+Allerline,Antihistaminique,AllergoPharma,Respiratory
+Amoximox,Anticonvulsivant,HealthPlus,Cardiovascular
+Vitaline,Anxiolytique,Medix,Urology
+Dermzol,Antihypertenseur,NeuroPharma,Psychiatry
+Loramox,Antihistaminique,Medix,Gastrointestinal
+Vitalone,AntidÃ©presseur,HealthPlus,Urology
+Amoxizol,Antihypertenseur,Medix,Psychiatry
+Dermlone,Anxiolytique,UroMed,Cardiovascular
+Allermed,Antihypertenseur,HealthPlus,Psychiatry
+Gastrozole,Antibiotique,CardioCare,Urology
+Neurodine,AntidÃ©presseur,HealthPlus,Respiratory
+Loracin,Inhibiteur de la pompe Ã  protons,NeuroPharma,Urology
+Neuroline,AntidÃ©presseur,GastroPharma,Nervous system
+Amoxidine,Antihypertenseur,UroMed,Urology
+Cefalone,Anti-inflammatoire,Medix,Antibiotic

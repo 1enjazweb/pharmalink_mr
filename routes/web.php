@@ -84,6 +84,8 @@ Route::middleware(['auth', 'role:supplier'])->prefix('suppliers')->name('supplie
     Route::get('/{supplier}/edit', [SupplierController::class, 'edit'])->name('edit');
     Route::put('/{supplier}', [SupplierController::class, 'update'])->name('update');
     Route::delete('/{supplier}', [SupplierController::class, 'destroy'])->name('destroy');
+Route::get('/supplier/search', [SupplierController::class, 'search'])->name('medicines.search');
+Route::get('/documents', [SupplierController::class, 'documents'])->name('documents');
 
     // ✅ إدارة الطلبات للمورد
     Route::get('/orders', [OrderController::class, 'indexForSupplier'])->name('orders.index');

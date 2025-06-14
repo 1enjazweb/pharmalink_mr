@@ -34,17 +34,36 @@ class PharmacyController extends Controller
      */
     public function store(Request $request)
     {
+if (auth()->user()->role !== 'pharmacy') {
+    abort(403, 'غير مصرح لك.');
+}
 
         $user = auth()->user(); // ✅ تصحيح الكتابة
 
         // ✅ التحقق من صلاحية الاشتراك
-        if (
-            !$user->subscription || 
-            !$user->subscription->is_active || 
-            now()->gt($user->subscription->end_date)
-        ) {
-            return redirect()->route('subscription.form')->with('error', 'انتهى اشتراكك أو غير مفعل، يرجى التجديد.');
-        }
+       if (
+    !$user->subscription || 
+    !$user->subscription->is_active || 
+    now()->gt($user->subscription->end_date)
+) {
+    // إذا لا توجد فترة تجريبية مسجلة، نمنح المستخدم 25 يوم
+    if (!$user->trial_ends_at) {
+        $user->trial_ends_at = now()->addDays(25);
+        $user->save();
+
+        session()->flash('info', 'لقد بدأت فترة تجريبية مجانية لمدة 25 يومًا.');
+    }
+
+    // إذا انتهت الفترة التجريبية
+    if (now()->gt($user->trial_ends_at)) {
+        return redirect()->route('subscription.form')
+            ->with('error', 'انتهت فترة التجربة المجانية الخاصة بك. يُرجى الاشتراك لمواصلة استخدام المنصة.');
+    }
+
+    // ما زال في الفترة التجريبية
+    $remainingDays = now()->diffInDays($user->trial_ends_at, false);
+    session()->flash('info', 'أنت في فترة تجريبية. تبقى ' . $remainingDays . ' يومًا.');
+}
         $data = $request->validate([
         'quantite'        => 'required|integer|min:1',
         'medicine_id'     => 'required|exists:medicaments,id',

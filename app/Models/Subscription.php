@@ -15,6 +15,8 @@ class Subscription extends Model
         'start_date',
         'end_date',
         'is_active',
+        'amount',
+        'payment_proof',
     ];
 
     // ✅ تحويل الحقول إلى كائنات مناسبة

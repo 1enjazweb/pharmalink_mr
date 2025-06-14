@@ -1,6 +1,25 @@
 @extends('layouts.app')
 
 @section('content')
+@if(session('info'))
+ <div class="alert alert-info">
+{{ session('info') }}
+</div>
+@endif
+@php
+    $pdfPath = public_path('documents/subscription_' . auth()->id() . '.pdf');
+@endphp
+
+@if(Auth::check() && file_exists($pdfPath))
+    <a href="{{ asset('documents/subscription_' . auth()->id() . '.pdf') }}" target="_blank" class="btn btn-primary">
+        📄 عرض وثيقة الاشتراك
+    </a>
+@else
+    <p class="text-danger">لا توجد وثيقة اشتراك متاحة بعد.</p>
+@endif
+
+
+
 <div class="container">
     <h1 class="page-title">Liste des Médicaments</h1>
 <!-- Voir les commandes reçues -->

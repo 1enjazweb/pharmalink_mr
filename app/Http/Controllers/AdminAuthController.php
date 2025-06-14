@@ -1,6 +1,7 @@
 <?php 
 
 namespace App\Http\Controllers;
+    use Illuminate\Support\Facades\Log;
 
 use App\Models\User;
 use App\Models\Medicaments;
@@ -8,7 +9,8 @@ use App\Models\Order;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Session;
 use App\Models\subscription;
-
+use Illuminate\Support\Facades\Storage;
+use Barryvdh\DomPDF\Facade\Pdf;
 class AdminAuthController extends Controller
 {
     /**
@@ -104,7 +106,11 @@ class AdminAuthController extends Controller
         $password = $request->input('password');
 
         // تحقق بسيط من بيانات الدخول (يمكن تحسينه لاحقًا بقاعدة بيانات أو غيرها)
-        if ($username === 'admin' && $password === 'admin1234') {
+        if (
+    $username === env('ADMIN_USER') &&
+    $password === env('ADMIN_PASS')
+) 
+{
             Session::put('is_admin', true);
             return redirect()->route('admin.dashboard');
         }
@@ -125,4 +131,55 @@ class AdminAuthController extends Controller
         Session::forget('is_admin');
         return redirect()->route('admin.login');
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public function approveSupplier($id)
+{
+    $user = User::findOrFail($id);
+
+    // تفعيل الحساب
+    $user->update(['is_active' => true]);
+
+    // إنشاء PDF من View
+    $pdf = \Barryvdh\DomPDF\Facade\Pdf::loadView('pdf.subscription', ['supplier' => $user]);
+
+    // اسم الملف
+    $fileName = 'subscription_' . $user->id . '.pdf';
+    $savePath = public_path('documents/' . $fileName);
+
+    // تأكد أن مجلد documents موجود
+    if (!file_exists(public_path('documents'))) {
+        mkdir(public_path('documents'), 0777, true);
+    }
+
+    // حفظ الملف PDF
+    file_put_contents($savePath, $pdf->output());
+
+    return redirect()->back()->with('success', 'تم التفعيل وإنشاء الوثيقة.');
+}
 }

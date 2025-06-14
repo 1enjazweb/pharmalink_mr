@@ -8,7 +8,9 @@
 @if(session('success'))
     <div>{{ session('success') }}</div>
 @endif
-
+<haid>
+    <link rel="stylesheet" href="{{ asset('css/admin.css') }}">
+</haid>
 <table>
     <thead>
         <tr>

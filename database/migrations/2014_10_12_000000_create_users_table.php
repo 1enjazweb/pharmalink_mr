@@ -28,6 +28,7 @@ return new class extends Migration
            $table->string('masrafi_account')->nullable();
            $table->string('sedade_account')->nullable();
 
+        $table->datetime('trial_ends_at')->nullable();
 
 
 

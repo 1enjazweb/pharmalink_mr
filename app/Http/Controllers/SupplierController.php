@@ -2,7 +2,8 @@
 
 namespace App\Http\Controllers;
 use App\Models\Orders;
-
+use App\Models\GlobalMedicine;
+use Carbon\Carbon;
 use App\Models\medicaments;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
@@ -30,17 +31,41 @@ $user = auth()->user();
     /**
      * تخزين دواء جديد في قاعدة البيانات.
      */
-    public function store(Request $request)
+   
+public function store(Request $request)
 {
     $user = auth()->user();
-
-    // تحقق من الاشتراك
     $subscription = $user->subscription;
 
-    if (!$subscription || !$subscription->is_active || $subscription->end_date->lt(now())) {
-        return redirect()->route('subscription.form')->with('error', 'عليك تجديد الاشتراك الخاص بك قبل إضافة أدوية جديدة.');
+    // إذا لا يوجد اشتراك نشط
+    if (!$subscription || !$subscription->is_active) {
+        
+        // إذا لا يوجد تاريخ نهاية تجربة، نعطيه 25 يوم من الآن
+        if (!$user->trial_ends_at) {
+            $user->trial_ends_at = Carbon::now()->addDays(25);
+            $user->save();
+
+            session()->flash('info', 'لقد بدأت فترة تجريبية مجانية لمدة 25 يومًا.');
+        }
+
+        // إذا انتهت الفترة التجريبية
+        if (Carbon::now()->gt($user->trial_ends_at)) {
+            return redirect()->route('subscription.form')
+                ->with('error', 'انتهت فترة تجربتك المجانية. يُرجى الاشتراك لمواصلة استخدام المنصة.');
+        }
+
+        // ما زال في الفترة التجريبية
+        $remainingDays = Carbon::now()->diffInDays($user->trial_ends_at, false);
+        session()->flash('info', 'أنت في فترة تجريبية. تبقى ' . $remainingDays . ' يومًا.');
     }
 
+    // إذا كان الاشتراك موجود لكن انتهى
+    if ($subscription && Carbon::now()->gt($subscription->end_date)) {
+        return redirect()->route('subscription.form')
+            ->with('error', 'انتهى اشتراكك، يُرجى التجديد لمواصلة استخدام المنصة.');
+    }
+
+    // التحقق من صحة البيانات
     $validated = $request->validate([
         'nom' => 'required|string',
         'description' => 'required|string',
@@ -52,24 +77,29 @@ $user = auth()->user();
         'expiration_date' => 'required|date',
     ]);
 
+    // معالجة الصورة إن وُجدت
     if ($request->hasFile('photo')) {
         $validated['photo'] = $request->file('photo')->store('image', 'public');
     }
 
-    $validated['supplier_id'] = $user->id; // ربط الدواء بالمورد الحالي
+    $validated['supplier_id'] = $user->id;
 
     medicaments::create($validated);
 
     return redirect()->route('suppliers.index')->with('success', 'تمت إضافة الدواء بنجاح');
 }
-
-
-    /**
+/**
      * عرض نموذج تعديل دواء.
      */
     public function edit(string $id)
     {
-        $medicament = medicaments::findOrFail($id);
+        if (auth()->user()->role !== 'supplier') {
+    abort(403, 'غير مصرح لك.');
+}
+
+$medicament = Medicaments::where('id', $id)
+    ->where('supplier_id', auth()->id())
+    ->firstOrFail();
         return view('suppliers.edit', compact('medicament'));
     }
 
@@ -78,7 +108,13 @@ $user = auth()->user();
      */
     public function update(Request $request, string $id)
     {
-        $supplier = medicaments::findOrFail($id);
+        if (auth()->user()->role !== 'supplier') {
+    abort(403, 'غير مصرح لك.');
+}
+
+$medicament = Medicaments::where('id', $id)
+    ->where('supplier_id', auth()->id())
+    ->firstOrFail();
 
         $validated = $request->validate([
             'nom' => 'required|string',
@@ -108,7 +144,13 @@ $user = auth()->user();
      */
     public function destroy(string $id)
     {
-        $supplier = medicaments::findOrFail($id);
+        if (auth()->user()->role !== 'supplier') {
+    abort(403, 'غير مصرح لك.');
+}
+
+$medicament = Medicaments::where('id', $id)
+    ->where('supplier_id', auth()->id())
+    ->firstOrFail();
 
         if ($supplier->photo && Storage::exists('public/' . $supplier->photo)) {
             Storage::delete('public/' . $supplier->photo);
@@ -118,4 +160,28 @@ $user = auth()->user();
 
         return redirect()->route('suppliers.index')->with('success', 'تم حذف الدواء بنجاح');
     }
+
+ public function search(Request $request)
+    {
+        $query = $request->get('query');
+
+        $medicines = GlobalMedicine::where('name', 'LIKE', "%{$query}%")->get();
+
+        return response()->json($medicines);
+    }
+public function documents()
+{
+    $supplier = auth()->user();
+    $fileName = 'subscription_' . $supplier->id . '.pdf';
+    $filePath = public_path('documents/' . $fileName); // ✅ بدل storage_path
+
+    if (file_exists($filePath)) {
+        return response()->file($filePath); // عرض في المتصفح
+    }
+
+    return back()->with('error', 'لا يوجد ملف وثائق بعد.');
+}
+
+
+
 }

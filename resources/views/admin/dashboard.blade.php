@@ -109,7 +109,7 @@
     </div>
 
     <div class="main-content">
-        <h2>Bienvenue, Admin</h2>
+        <h2><em>Bienvenue,  Monsieur Admin</em></h2> 
         <p>Contenu principal de la page ici...</p>
     </div>
 </div>
