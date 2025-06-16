@@ -19,10 +19,13 @@ WORKDIR /var/www/html
 # Copy app files
 COPY . /var/www/html
 
-# Install Composer
+# Install Composer binary
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 
-# Permissions
+# Run composer install
+RUN composer install --no-dev --optimize-autoloader
+
+# Set permissions
 RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cache
 
 EXPOSE 80
